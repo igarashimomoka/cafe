@@ -1,0 +1,28 @@
+
+/* 2026-12-29 confirmation revision */
+.review-section{margin:32px auto;text-align:center}
+.review-section h2{color:#3f557a;font-family:Georgia,"Yu Mincho",serif;font-weight:400}
+.style-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.style-grid article{background:#fffbf2;border:1px solid #cdbd9d;outline:1px solid #efe5d3;outline-offset:-6px;padding:22px 16px;line-height:1.9;color:#435574}
+.style-grid h3{font-size:17px;color:#3d5277;margin:0 0 10px}
+.style-grid p{font-size:14px;margin:0}
+.location-note,.review-tools{color:#435574;font-size:14px;line-height:1.8}
+.review-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:18px 0}
+.review-menu{text-align:left}
+.menu-item{border-bottom:1px dotted #bea98b;padding:18px 2px;color:#405471}
+.menu-line{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.menu-line h3{font-size:16px;color:#394e73;margin:0;line-height:1.6}
+.menu-line strong{flex-shrink:0;color:#52628b;font-family:Georgia,"Yu Mincho",serif;font-size:17px}
+.menu-item>p{margin:7px 0 10px;font-size:14px;line-height:1.8}
+.menu-item details,.review-faq{background:#f8f2e7;border:1px solid #e2d4bf;border-radius:4px;color:#405471;text-align:left;font-size:14px}
+.menu-item summary,.review-faq summary{cursor:pointer;padding:12px 14px;line-height:1.6;font-weight:600}
+.menu-item details p,.review-faq p{padding:0 14px 12px;margin:0;line-height:1.85}
+.review-faq{margin:12px 0}
+.review-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style-position:inside;padding:0;text-align:left}
+.review-flow li{border:1px solid #d6c3a8;background:#fffaf1;padding:12px;font-size:14px;color:#405471}
+.works-gallery .works-card{background:#fffaf1;border-color:#c9b58d;box-shadow:inset 0 0 0 5px #f5ead8,0 6px 15px #63749a12}
+.works-gallery .works-card:before,.works-gallery .works-card:after{color:#aa946f}
+.works-gallery .works-card .cat{color:#526486}
+.works-gallery .works-card .image-frame{border-color:#d5c6ad}
+@media(min-width:761px){.works-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.style-grid,.review-flow{grid-template-columns:1fr}.menu-line{gap:7px}.menu-line h3,.menu-line strong{font-size:14px}.works-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}

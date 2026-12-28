@@ -1,0 +1,91 @@
+/* MoMorie Kissa — illustrated entrance and moonlit street. Shared by all 14 pages. */
+:root{--momo-cream:#faf3e9;--momo-navy:#30436f;--momo-gold:#c9a66c;--momo-dusty-pink:#d1a6ba}
+.site .momorie-header{
+ position:relative;z-index:21;min-height:88px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:20px!important;padding:19px clamp(26px,4vw,64px)!important;
+ background:radial-gradient(ellipse at 7% 0%,#eadbcf66,transparent 42%),radial-gradient(ellipse at 91% 100%,#e3c5d333,transparent 38%),repeating-linear-gradient(115deg,#ad8c7010 0 1px,transparent 1px 5px),var(--momo-cream)!important;
+ border:0!important;border-bottom:1px solid #a997a2!important;box-shadow:none!important;overflow:visible!important;
+}
+.site .momorie-header:before{content:""!important;position:absolute!important;z-index:-1!important;inset:6px!important;border:3px double #b4a3aa!important;border-radius:0!important;pointer-events:none!important}
+.site .momorie-header:after{display:none!important;content:none!important}
+.momorie-header .momo-corner{position:absolute;inset:6px auto auto 6px;width:17px;height:17px;border:1px solid #b4a3aa;border-top:0;border-left:0;border-radius:0 0 100% 0;pointer-events:none}
+.momorie-header .momo-corner.right{left:auto;right:6px;transform:scaleX(-1)}
+.site .momorie-header .brand{margin:0!important;padding:0!important;display:flex!important;align-items:center!important;gap:12px!important;flex-shrink:0!important;max-width:none!important;color:var(--momo-navy)!important;text-shadow:none!important;text-decoration:none!important;white-space:nowrap!important;line-height:1.3!important}
+.momorie-header .momo-brand-copy{display:flex;flex-direction:column;gap:5px}
+.site .momorie-header .momo-brand-name{font-family:'Noto Serif CJK JP','Yu Mincho',serif;font-weight:800;font-size:clamp(18px,2vw,25px)!important;letter-spacing:.14em;white-space:nowrap;color:var(--momo-navy)}
+.site .momorie-header .brand small{font:600 11px Georgia,serif!important;letter-spacing:.085em!important;color:#655879!important;display:block!important;margin:0!important;white-space:nowrap}
+.site .momorie-header .momo-cup{width:42px!important;height:32px!important;display:block!important;flex:none!important;background:url('momorie_new_reference.webp') no-repeat -77px -26px/1254px auto!important;mix-blend-mode:multiply;color:transparent!important}
+.site .momorie-header .momo-main-nav{display:flex!important;align-items:center!important;justify-content:center!important;flex:1 1 auto;gap:clamp(14px,2.1vw,31px)!important;border-left:1px solid #b2a0b3;padding:0 0 0 16px!important;margin:0!important;flex-wrap:nowrap!important;font:600 15px Georgia,serif!important}
+.site .momorie-header .momo-main-nav a{color:var(--momo-navy)!important;display:inline-flex!important;align-items:center;justify-content:center;min-height:40px;padding:3px 1px!important;font:600 15px Georgia,serif!important;letter-spacing:.02em!important;white-space:nowrap;border:0!important;background:none!important;text-decoration:none!important;position:relative}
+.site .momorie-header .momo-main-nav a[aria-current=page]:before{content:"";position:absolute;left:0;right:0;bottom:2px;border-bottom:1px solid var(--momo-navy)}
+.site .momorie-header .momo-main-nav a[aria-current=page]:after{content:"◆";position:absolute;bottom:-2px!important;left:50%;transform:translateX(-50%);font-size:8px;color:var(--momo-navy)}
+.site .momorie-header .momo-main-nav a:hover{color:#a06585!important}
+.site .momorie-header .momo-deco{flex:0 0 64px;height:44px;position:relative;display:flex;align-items:center;gap:8px}
+.momo-header-butterfly{display:block;width:34px;height:30px;background:url('momorie_new_reference.webp') no-repeat -970px -15px/1137px auto;mix-blend-mode:multiply}
+.momo-header-star{font-size:19px;color:#b79460}
+.momo-moon-ribbon{position:absolute;z-index:22;right:12px;top:0;width:24px;height:103px;background:linear-gradient(90deg,#526797,#6d80ad 48%,#526797);border-inline:3px double #d0c6bc;clip-path:polygon(0 0,100% 0,100% 100%,50% 87%,0 100%);pointer-events:none}
+.momo-moon-ribbon:before{content:"";position:absolute;width:13px;height:13px;top:21px;left:2px;border-radius:50%;box-shadow:-4px 2px 0 0 #f5dfac;transform:rotate(-22deg)}
+.momo-moon-ribbon:after{content:"✦";position:absolute;top:42px;left:3px;color:#e5c58e;font:15px Georgia,serif}
+.site .momorie-header .menu-toggle,.site .momorie-header .about-menu-toggle{display:none!important}
+.site .momorie-awning{height:24px!important;position:relative;background:radial-gradient(ellipse 23px 22px at 23px 0,#788bb7 97%,transparent 100%) 0 0/92px 24px repeat-x,radial-gradient(ellipse 23px 22px at 69px 0,#d7abba 97%,transparent 100%) 0 0/92px 24px repeat-x,#fbf3ea!important;box-shadow:none!important;margin:0!important;border:0!important}
+.site .momorie-awning:before,.site .momorie-awning:after{display:none!important;content:none!important}
+.site .momorie-header a:focus-visible,.site .momorie-header button:focus-visible{outline:2px solid #405a92!important;outline-offset:4px}
+
+/* Landscape artwork is decorative; sign, navigation and legal text are HTML. */
+.site .town.reference-town.momo-moonlit-town{
+ display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:23px;
+ position:relative!important;aspect-ratio:3/1;min-height:285px!important;height:auto!important;
+ background:#f9f2e9 url('momorie_moonlit_street.png') center center/cover no-repeat!important;
+ border-top:5px double #c5a9a6!important;padding:32px 16px 24px!important;overflow:hidden!important;box-sizing:border-box
+}
+.site .momo-moonlit-town .skyline-side{display:none!important}
+.site .momo-moonlit-town .town-heading{position:relative!important;inset:auto!important;transform:none!important;width:min(37%,460px)!important;min-width:280px!important;max-width:100%!important;margin:0!important;padding:15px 16px 12px!important;border:5px double #c7a572!important;border-radius:46% 46% 9px 9px/18% 18% 9px 9px!important;box-shadow:0 5px 0 #7c659052,0 0 0 4px #fff5e790!important;background:#faf2e6ed!important;color:#30436f}
+.site .momo-moonlit-town .town-heading:before{content:"✦";position:absolute;top:-12px;left:50%;transform:translateX(-50%);color:#c6a46d;text-shadow:0 1px 1px #fffef6;font-size:20px}
+.site .momo-moonlit-town .town-title{font:italic bold clamp(23px,2.5vw,34px) Georgia,serif!important;color:#314978!important;letter-spacing:.04em!important}
+.site .momo-moonlit-town .town-sub{font-family:'Noto Serif CJK JP','Yu Mincho',serif!important;font-size:11px!important;color:#69587a!important;letter-spacing:.09em!important;margin-top:7px}
+.site .momo-moonlit-town .town-nav{position:relative!important;inset:auto!important;transform:none!important;max-width:100%!important;width:auto!important;display:flex!important;justify-content:center;align-items:center;flex-wrap:wrap;gap:9px 13px!important;min-height:0!important;padding:9px 16px!important;white-space:normal!important;background:#fff7e9ef!important;border:3px double #b9a07b!important;border-radius:5px!important;box-shadow:0 3px 10px #675f6e22!important}
+.site .momo-moonlit-town .town-nav a{font:600 12px Georgia,serif!important;color:#30436f!important;min-height:35px!important;padding:7px 2px!important}
+.site .momo-moonlit-town .town-nav span{color:#ad885c;font-size:10px!important}
+.site .bottom.reference-bottom.momo-night-bottom{
+ background:radial-gradient(ellipse at center,#435687,#2b3d68 70%)!important;color:#fff2de!important;
+ padding:24px clamp(22px,4vw,65px) 18px!important;gap:15px 24px!important;
+ border-top:6px double #c8ad7c!important;position:relative!important
+}
+.site .momo-night-bottom:before{content:"";position:absolute;inset:5px 7px 6px;border:1px solid #e6c99865;pointer-events:none}
+.site .momo-night-bottom .footer-brand strong{color:#fff5e5!important}
+.site .momo-night-bottom .footer-brand small{color:#e6d9e4!important}
+.site .momo-night-bottom .footer-brand>span{display:inline-block;color:#e1bd80!important;font-size:24px}
+.site .momo-night-bottom .footer-social a{border:1px solid #d7bb8585!important;color:#fff2dc!important;border-radius:5px!important}
+.site .momo-night-bottom .footer-legal{border-top:1px solid #d8b57570!important;color:#fff2dc!important;padding-top:14px!important;font-size:11px!important}
+.site .momo-night-bottom .footer-legal a{color:#fff2dc!important;text-decoration-color:#d4b783!important}
+.site .momo-night-bottom a:hover,.site .momo-night-bottom a:focus-visible{color:#f9dca5!important}
+@media(max-width:1050px) and (min-width:901px){.site .momorie-header{padding-inline:24px 40px!important;gap:12px!important}.site .momorie-header .momo-main-nav{gap:13px!important;padding-left:10px!important}.site .momorie-header .momo-main-nav a{font-size:13px!important}.site .momorie-header .momo-deco{flex-basis:36px}.momo-header-star{display:none}}
+@media(max-width:900px){
+ .site .momorie-header{padding:14px 22px!important;min-height:70px!important;flex-wrap:wrap!important;gap:8px!important}
+ .site .momorie-header .brand{gap:6px!important;max-width:calc(100% - 89px)!important}
+ .site .momorie-header .momo-brand-name{font-size:clamp(14px,3.4vw,21px)!important;letter-spacing:.06em!important}
+ .site .momorie-header .brand small{font-size:9px!important;letter-spacing:.02em!important}
+ .site .momorie-header .momo-cup{width:30px!important;height:23px!important;background-size:878px auto!important;background-position:-54px -18px!important}
+ .site .momorie-header .momo-deco,.momo-moon-ribbon{display:none!important}
+ .site .momorie-header .menu-toggle,.site .momorie-header .about-menu-toggle{display:inline-flex!important;align-items:center;justify-content:center;min-height:41px!important;padding:7px 10px!important;color:#344775!important;background:#fbf2e7!important;border:1px solid #b9a4b1!important;border-radius:5px!important;font:600 11px Georgia,serif!important;white-space:nowrap}
+ .site .momorie-header .momo-main-nav{display:none!important;flex:0 0 100%!important;border-left:0!important;border-top:1px solid #bdafba!important;padding:8px 0 0!important;margin:0!important;gap:0!important;align-items:stretch!important;flex-direction:column!important}
+ .site .momorie-header .momo-main-nav[data-open=true]{display:flex!important}
+ .site .momorie-header .momo-main-nav a{font-size:14px!important;min-height:44px!important;justify-content:flex-start!important;padding:8px 14px!important;border-bottom:1px solid #d0c4cc!important}
+ .site .momorie-header .momo-main-nav a[aria-current=page]:after{left:auto;right:15px;bottom:auto!important;top:15px;transform:none}
+ .site .momorie-header .momo-main-nav a[aria-current=page]:before{display:none}
+ .site .momorie-awning{background-size:68px 20px,68px 20px,auto!important;height:20px!important;background-image:radial-gradient(ellipse 17px 18px at 17px 0,#788bb7 97%,transparent 100%),radial-gradient(ellipse 17px 18px at 51px 0,#d7abba 97%,transparent 100%),linear-gradient(#fbf3ea,#fbf3ea)!important}
+}
+@media(max-width:600px){
+ .site .town.reference-town.momo-moonlit-town{aspect-ratio:auto;min-height:0!important;gap:13px;padding:calc(100% / 3 + 20px) 14px 19px!important;background-position:top center!important;background-size:100% auto!important;border-top:4px double #c5a9a6!important}
+ .site .momo-moonlit-town .town-heading{width:min(100%,340px)!important;min-width:0!important;padding:11px 10px 9px!important}
+ .site .momo-moonlit-town .town-title{font-size:24px!important}
+ .site .momo-moonlit-town .town-sub{font-size:10px!important}
+ .site .momo-moonlit-town .town-nav{width:100%!important;gap:3px 8px!important;padding:3px 7px!important}
+ .site .momo-moonlit-town .town-nav a{font-size:11px!important;min-height:38px!important}
+ .site .momo-moonlit-town .town-nav span{font-size:7px!important}
+ .site .bottom.reference-bottom.momo-night-bottom{padding:20px 18px 16px!important;gap:13px!important}
+}
+@media(max-width:360px){.site .momorie-header{padding:12px 16px!important}.site .momorie-header .brand small{font-size:8px!important}.site .momorie-header .momo-brand-name{font-size:14px!important}.site .momorie-header .momo-cup{width:25px!important}.site .momo-moonlit-town .town-nav{gap:2px 7px!important}}
+
+/* Legal link: allow the shared legal links to wrap on narrow viewports. */
+.momo-night-bottom .footer-legal{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 14px;}
+.momo-night-bottom .footer-legal a{white-space:normal;overflow-wrap:anywhere;}
