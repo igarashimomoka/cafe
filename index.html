@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+
+<html lang="ja"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>HOME | いがらしももか · MoMorie Kissa</title><style>
+:root{--ink:#3f507b;--blue:#6985b2;--pink:#af83a8;--rose:#e8cfdf;--line:#d8bfd0;--paper:#fffaf5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5eff2;color:var(--ink);font-family:'Noto Serif CJK JP','Yu Mincho','Hiragino Mincho ProN',serif}
+.site{width:min(1200px,100%);margin:0 auto;background:linear-gradient(125deg,#fffaf6 0%,#fef9fb 43%,#f7f1f9 100%);box-shadow:0 0 45px #7084a522;overflow:hidden;min-height:100vh}
+.top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:18px 49px 18px;background:#fffafaec;border-bottom:2px solid #e5d6e0}
+.brand{font-weight:800;letter-spacing:.10em;font-size:18px;white-space:nowrap}.brand small{display:block;font:italic 12px Georgia,serif;letter-spacing:.15em;color:#94799b;margin-top:4px}
+.teacup{font-size:23px;margin-right:6px}.nav{display:flex;flex-wrap:wrap;gap:26px;font:bold 13px Georgia,serif;letter-spacing:.05em}.nav a{text-decoration:none;color:#4e567c;padding:8px 0}.nav a.current{border-bottom:2px solid #a789bb}.nav a:hover{color:#a37ea5}
+.scallop{height:20px;background:radial-gradient(ellipse 50% 100% at 50% 0%,#d2d2eb 98%,transparent 100%) 0 0/50px 19px repeat-x, repeating-linear-gradient(90deg,#ead1dd 0 25px,#c4d2ea 25px 50px)}
+.hero{position:relative;min-height:205px;padding:36px 38px 30px;text-align:center;background:radial-gradient(circle at 8% 72%,#dfe8f7 0,transparent 35%),radial-gradient(circle at 93% 45%,#f3dce9 0,transparent 32%)}
+.hero h1{font:italic normal 42px Georgia,serif;color:#4b5b90;margin:3px 0 10px;letter-spacing:.03em}.hero p{font-size:14px;letter-spacing:.08em;color:#7c6b90;margin:0}.hero .kicker{font:italic 13px Georgia,serif;color:#9c7a9f;letter-spacing:.23em}.float-deco{position:absolute;color:#849bc5;font-size:34px;opacity:.65;pointer-events:none}.float-deco.left{left:9%;top:50px}.float-deco.right{right:10%;bottom:28px;transform:rotate(-20deg)}
+.content{padding:8px 61px 58px}.heading{text-align:center;margin:10px 0 27px}.heading h2{font:italic 39px Georgia,serif;margin:0;color:#536196}.heading p{color:#937c9b;font-size:13px;letter-spacing:.08em;margin:8px 0}.rule{display:flex;align-items:center;justify-content:center;gap:14px;color:#b28bab;margin:12px auto}.rule:before,.rule:after{content:'';display:block;width:90px;height:1px;background:#dbc4d4}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 27px}
+.work{background:#fffcf9;border:1px solid #d8c4d4;box-shadow:0 5px 16px #8f729217;position:relative;padding:12px 12px 17px;border-radius:8px;min-width:0;transition:transform .2s ease,box-shadow .2s ease}
+.work:before,.work:after{position:absolute;color:#c0a1b9;font-size:16px;z-index:2}.work:before{content:'✧';top:0;left:1px}.work:after{content:'✧';right:1px;bottom:2px}
+.work:hover{transform:translateY(-3px);box-shadow:0 11px 24px #8f729229}.art{position:relative;aspect-ratio:4 / 3;background:linear-gradient(125deg,#edf0fb,#f6e9f3);border:1px solid #e7d9e4;overflow:hidden;border-radius:5px}
+.art img{display:block;width:100%;height:100%;object-fit:cover}.art.business img{object-fit:contain;background:#f2ecf4}.art.photo img{object-position:center 41%}
+.art .corner{position:absolute;bottom:10px;left:11px;padding:5px 11px;background:#fff8f5ed;color:#8176a3;border:1px solid #e6cddd;border-radius:40px;font:italic 11px Georgia,serif;box-shadow:0 2px 9px #a88cb12a}
+.foot{padding:13px 5px 0}.category{display:block;font:bold 10px Georgia,serif;letter-spacing:.16em;color:#ae87ac;margin:0 0 7px}.work-title{font-family:'Noto Serif CJK JP','Yu Mincho',serif;font-weight:700;line-height:1.6;font-size:18px;margin:0;color:#485a89}
+.more{display:flex;align-items:center;gap:11px;justify-content:center;margin-top:35px;font-family:Georgia,serif;color:#58719e;font-size:14px}.more:before,.more:after{content:'✦';color:#a58ab7;font-size:12px}
+.next{padding:19px 28px 28px;margin:10px 61px 60px;background:#fff9ef;border:1px solid #d7bbcc;border-radius:11px;text-align:center;box-shadow:inset 0 0 0 6px #fffcf6}
+.next h2{font:italic 30px Georgia,serif;margin:7px 0 6px;color:#516595}.next p{font-size:14px;color:#77718c;margin:0}
+.town{height:75px;background:linear-gradient(0deg,#cbd3ed96 0 22px,transparent 22px),repeating-linear-gradient(90deg,#dce1f4ab 0 32px,#f6e2e9aa 32px 65px);position:relative;border-top:1px solid #e5d8e2;overflow:hidden;text-align:center;color:#667fae;font:italic 14px Georgia,serif;padding-top:15px}.town:before{content:'♧  ♡   ♧      ✦         ♧   ✦      ♧';position:absolute;left:0;right:0;bottom:8px;color:#778bb9;opacity:.55;font-size:25px;letter-spacing:12px}
+.bottom{background:#53648f;color:#fff;padding:24px 30px;text-align:center;display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;gap:15px;font-size:12px}.bottom a{color:#f9f4ff;text-decoration:none}.bottom small{color:#eee1f0}
+@media (max-width:750px){.top{padding:16px 17px;flex-direction:column;align-items:flex-start;gap:10px}.brand{font-size:16px}.nav{gap:13px;font-size:11px}.hero{min-height:175px;padding:33px 18px}.hero h1{font-size:33px}.hero p{font-size:12px}.float-deco{font-size:21px}.float-deco.left{left:3%;top:45px}.float-deco.right{right:4%;bottom:25px}.content{padding:3px 17px 36px}.heading h2{font-size:34px}.gallery{gap:13px 10px}.work{padding:7px 7px 13px}.foot{padding:10px 2px 0}.work-title{font-size:13px}.category{font-size:9px;letter-spacing:.045em}.art .corner{font-size:8px;left:5px;bottom:5px;padding:3px 5px}.next{margin:10px 18px 32px}.town{height:60px}.bottom{padding:20px 10px;font-size:11px;gap:8px}}
+
+/* Delicate cafe-paper detailing: inspired by the user's original MoMorie Kissa reference */
+.site{background:radial-gradient(circle at 8% 30%,#fff4f6 0%,transparent 22%),linear-gradient(125deg,#fffaf6 0%,#fef9fb 44%,#f7f1f9 100%)}
+.hero{overflow:hidden;border-bottom:1px solid #eadbe4;background:radial-gradient(circle at 8% 72%,#dfe8f7 0,transparent 36%),radial-gradient(circle at 93% 45%,#f3dce9 0,transparent 34%),repeating-linear-gradient(0deg,#fffaf7 0,#fffaf7 28px,#fdf5f7 29px)}
+.hero:before,.hero:after{content:'❧';position:absolute;top:24px;font-size:39px;line-height:1;color:#9d8cbe;opacity:.42}
+.hero:before{left:28px;transform:rotate(-30deg)}.hero:after{right:28px;transform:rotate(140deg)}
+.hero .kicker{position:relative;display:inline-block;padding:7px 24px;border:1px solid #bfa8c6;background:#fffdf9cf;border-radius:30px;box-shadow:0 3px 0 #e5d7e8;letter-spacing:.10em}
+.heading h2{letter-spacing:.03em}
+.gallery::before{content:'';position:absolute;pointer-events:none;inset:-15px -18px;border:1px solid #e9dce7;border-radius:16px}
+.gallery{position:relative}
+.work{box-shadow:0 5px 16px #8f729217,inset 0 0 0 5px #fff8f9}
+.work:hover{transform:translateY(-3px);box-shadow:0 11px 24px #8f729229}
+.content{position:relative}
+.content:before,.content:after{position:absolute;pointer-events:none;color:#8396bf;opacity:.48;font-size:27px;top:225px}
+.content:before{content:'❀';left:22px}.content:after{content:'✿';right:22px}
+.next{position:relative;margin-top:22px;border:1px solid #d7bbcc;box-shadow:inset 0 0 0 6px #fffcf6,0 5px 10px #998ba319}
+.next:before,.next:after{position:absolute;color:#a995c2;top:50%;font-size:26px;transform:translateY(-50%)}
+.next:before{content:'❧';left:20px}.next:after{content:'❧';right:20px;transform:translateY(-50%) scaleX(-1)}
+.town{height:auto;padding:0;position:relative;background:linear-gradient(#fff9f7,#eae7f6);border-top:1px solid #e7dbe5}
+.town:before{content:none}
+.town .town-label{position:relative;z-index:2;margin:15px auto -19px;border:1px solid #cab0cf;border-radius:26px;max-width:290px;background:#fff9f6;box-shadow:0 3px 0 #dfd5e6;color:#536893;font:italic 17px Georgia,serif;padding:8px 18px;text-align:center}
+.town svg{display:block;width:100%;height:148px;fill:none}
+.town .skyline{fill:#b2bddf;stroke:#7f91c1;stroke-width:1.5}
+.town .light{fill:#f8e9dd;stroke:#8492b8;stroke-width:1.5}
+.town .ink{stroke:#8292bd;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.town .star{fill:#a5a9d2}
+.bottom{border-top:2px solid #7f8db7;background:#52648e}
+.bottom a{border-bottom:1px solid #ffffff77}
+@media(max-width:750px){.hero:before,.hero:after{font-size:25px;opacity:.32}.hero:before{left:7px}.hero:after{right:7px}.content:before,.content:after{display:none}.gallery:before{inset:-9px -7px}.town .town-label{font-size:14px;margin:10px auto -14px;max-width:245px}.town svg{height:108px}.next:before,.next:after{display:none}}
+
+/* 2026-12-25: HOME work-in-progress: antique Kissa Service Menu + About letter + Contact */
+.section-kicker{font:italic 12px Georgia,serif;color:#ae829e;letter-spacing:.20em;text-align:center;margin:0 0 6px}
+.service-section{position:relative;padding:48px 62px 66px;background:radial-gradient(circle at 4% 20%,#e8edf6 0,transparent 28%),radial-gradient(circle at 96% 85%,#f8e9ef 0,transparent 32%),linear-gradient(#fff9f9,#faf5f9)}
+.service-section:before,.service-section:after{position:absolute;content:'✿';font-size:32px;color:#a7a1c6;opacity:.5;top:145px;pointer-events:none}
+.service-section:before{left:25px}.service-section:after{right:25px}
+.service-paper{position:relative;max-width:890px;margin:auto;padding:28px 58px 34px;background:linear-gradient(125deg,#fffbef 0%,#fffdf7 50%,#fff8f2 100%);border:1px solid #d9bacb;border-radius:13px;box-shadow:0 10px 28px #7d73911d,inset 0 0 0 7px #fffdf7,inset 0 0 0 8px #ebdbe2}
+.service-paper:before,.service-paper:after{position:absolute;top:12px;color:#b5a2c3;font:26px Georgia,serif;content:'❧'}
+.service-paper:before{left:14px;transform:rotate(-25deg)}.service-paper:after{right:14px;transform:rotate(150deg)}
+.service-head{text-align:center;padding:0 0 22px;border-bottom:1px solid #e4d1d9}
+.service-head h2{font:italic 43px Georgia,serif;letter-spacing:.03em;color:#526594;margin:0 0 5px}
+.service-head p{font-size:14px;line-height:2;color:#88758b;margin:0}
+.service-ribbon{font:italic 12px Georgia,serif;letter-spacing:.16em;color:#a487a6;padding:6px 18px;background:#f1e4ef;border:1px solid #ddc4d5;border-radius:50px;display:inline-block;margin:0 auto 10px}
+.service-rows{padding:13px 15px 9px}
+.service-row{display:grid;grid-template-columns:42px 55px minmax(0,1fr);align-items:center;gap:15px;padding:20px 0;border-bottom:1px dashed #e2cad6}
+.service-row:last-child{border-bottom:none}
+.service-num{font:italic 19px Georgia,serif;color:#a794b0;white-space:nowrap}
+.service-icon{width:52px;height:52px;border:1px solid #dfc9da;border-radius:9px;display:flex;justify-content:center;align-items:center;background:linear-gradient(145deg,#f8edf3,#e9e6f4);font-size:27px;color:#6a80b1;box-shadow:0 2px 0 #f5e5eb}
+.service-row h3{font:bold 20px Georgia,serif;letter-spacing:.04em;color:#4c5f8a;margin:0 0 7px}
+.service-row p{font-size:13px;line-height:1.8;color:#857486;margin:0}
+.service-note{font-size:12px;color:#9d819b;text-align:center;margin:12px 0 0}
+.service-cta{display:flex;justify-content:center;margin-top:21px}
+.service-cta a,.letter-cta,.contact-cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;color:#fffaf8;background:linear-gradient(125deg,#7189b5,#526994);box-shadow:0 3px 0 #45597f;border-radius:30px;padding:12px 32px;font-size:14px;font-weight:700;letter-spacing:.025em;min-height:44px}
+.service-cta a:hover,.letter-cta:hover,.contact-cta:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.letter-section{padding:28px 67px 58px;background:linear-gradient(#faf5f9,#fff9f9)}
+.letter-paper{position:relative;max-width:890px;margin:auto;padding:38px 60px;background:repeating-linear-gradient(0deg,#fffcf8 0,#fffcf8 29px,#fff8f8 30px);border:1px solid #e2cbd5;border-radius:9px;box-shadow:0 8px 20px #9b7b9b15,inset 0 0 0 7px #fffcf9}
+.letter-paper:before{content:'✉';position:absolute;right:33px;top:22px;font-size:38px;color:#be9ab4;opacity:.6}
+.letter-paper h2{font:italic 37px Georgia,serif;color:#526594;margin:0 0 4px}
+.letter-paper h3{font-size:20px;line-height:1.7;color:#4e638e;margin:16px 0 18px}
+.letter-paper p{font-size:14px;line-height:2.2;color:#63708a;max-width:640px;margin:0 0 13px}
+.letter-sign{font:italic 17px Georgia,serif;color:#aa86a4;text-align:right;margin:10px 0 23px}
+.letter-cta{background:#fff5f8;color:#526994;border:1px solid #d9bdcc;box-shadow:0 3px 0 #efe0e7;padding:10px 25px}
+.contact-section{padding:4px 67px 62px;background:#fff9f9}
+.contact-paper{max-width:890px;text-align:center;margin:auto;padding:33px 48px 35px;border:1px solid #dfcbd5;border-radius:12px;background:radial-gradient(circle at 2% 100%,#eeeaf7,transparent 40%),linear-gradient(#fffdf7,#fdf7f7);box-shadow:inset 0 0 0 7px #fffdfb,0 7px 20px #8f789519}
+.contact-illustration{font-size:42px;color:#98a2c9;letter-spacing:.20em;margin:0 0 5px}
+.contact-paper h2{font:italic 36px Georgia,serif;color:#526594;margin:0 0 12px}
+.contact-paper h3{font-size:18px;color:#4d6089;line-height:1.8;margin:0 0 10px}
+.contact-paper p{font-size:14px;line-height:1.95;color:#82768a;margin:0 auto 15px;max-width:600px}
+.contact-paper .reply{font-size:12px;color:#9c859d;margin:17px 0 0}
+.contact-cta{margin-top:6px}
+.service-anchor-summary{margin:0;padding:0;font-size:0;height:0;overflow:hidden}
+@media (max-width:750px){
+ .service-section{padding:32px 17px 36px}
+ .service-section:before,.service-section:after{display:none}
+ .service-paper{padding:24px 18px 27px;box-shadow:0 7px 18px #7d739113,inset 0 0 0 5px #fffdf7,inset 0 0 0 6px #ebdbe2}
+ .service-paper:before,.service-paper:after{font-size:21px}
+ .service-head h2{font-size:35px}.service-head p{font-size:12px}
+ .service-rows{padding:9px 5px 0}
+ .service-row{grid-template-columns:25px 42px minmax(0,1fr);gap:9px;padding:17px 0}
+ .service-num{font-size:14px}.service-icon{width:40px;height:40px;font-size:22px}
+ .service-row h3{font-size:16px;margin-bottom:3px}.service-row p{font-size:11px;line-height:1.7}
+ .service-cta a{font-size:12px;padding:12px 17px}
+ .letter-section,.contact-section{padding:12px 17px 36px}
+ .letter-paper{padding:28px 22px}.letter-paper:before{right:16px;top:15px;font-size:24px}
+ .letter-paper h2{font-size:31px}.letter-paper h3{font-size:16px}.letter-paper p{font-size:12px;line-height:2}
+ .contact-paper{padding:27px 20px}.contact-illustration{font-size:31px}.contact-paper h2{font-size:32px}.contact-paper h3{font-size:16px}.contact-paper p{font-size:12px}
+}
+
+/* --- Original MoMorie HOME first view — 2026-12-25 --- */
+.hero.landing-hero{position:relative;padding:20px 36px 36px;min-height:auto;overflow:hidden;background:linear-gradient(180deg,#fffbf6,#fff7fa 72%,#f5eef8);border-bottom:1px solid #ead8e2}
+.hero.landing-hero:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#af94be20 1px,transparent 1px);background-size:18px 18px;opacity:.55}
+.landing-hero .welcome-ribbon{position:relative;display:table;margin:0 auto 0;padding:9px 27px;color:#92789f;border:1px solid #dcc3d8;border-radius:50px;background:#f8edf3;letter-spacing:.18em;font:italic 11px Georgia,serif;box-shadow:0 2px 0 #f0e0ea}
+.artwork-frame{position:relative;max-width:960px;margin:0 auto -10px;min-height:0;background:radial-gradient(circle at center,#fffefa 0%,#fff7fb 65%,#f9eef8 100%);border-bottom:1px solid #ead9e5}
+.still-life-art{display:block;width:min(100%,830px);height:auto;margin:0 auto;filter:saturate(.93)}
+.frame-ornament{position:absolute;color:#bea4c1;opacity:.75;font:34px Georgia,serif;top:24%;pointer-events:none}.frame-ornament-left{left:7%}.frame-ornament-right{right:7%;transform:rotate(180deg)}
+.landing-copy{position:relative;margin:0 auto;max-width:760px;padding:15px 24px 0;text-align:center}
+.landing-copy .landing-en{font:italic 13px Georgia,serif;color:#9f7fa4;letter-spacing:.11em;margin:3px 0 12px}
+.landing-copy h1{font:bold 34px 'Noto Serif CJK JP','Yu Mincho',serif;letter-spacing:.16em;color:#4d608c;margin:0 auto 14px;line-height:1.55}
+.landing-copy .landing-intro{max-width:700px;font:14px 'Noto Serif CJK JP','Yu Mincho',serif;line-height:2;color:#687698;margin:0 auto 19px;letter-spacing:.04em}
+.landing-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.landing-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:12px 28px;text-decoration:none;border-radius:50px;font-size:13px;font-weight:bold;transition:transform .2s ease,filter .2s ease}
+.landing-button.primary{background:linear-gradient(135deg,#6e86b2,#536b98);border:1px solid #536b98;color:white;box-shadow:0 4px 0 #425980}
+.landing-button.secondary{background:#fffaf8;border:1px solid #cba8bf;color:#866688;box-shadow:0 4px 0 #eddce6}
+.landing-button:hover{transform:translateY(-2px);filter:brightness(1.03)}
+.landing-dots{position:relative;text-align:center;color:#bea3bd;letter-spacing:.25em;font-size:12px;margin:28px 0 0}
+@media(max-width:750px){.hero.landing-hero{padding:21px 10px 29px}.landing-hero .welcome-ribbon{font-size:10px;padding:8px 16px}.still-life-art{width:100%;max-width:550px}.artwork-frame{margin:0 auto -12px}.frame-ornament{display:none}.landing-copy{padding:10px 14px 0}.landing-copy .landing-en{font-size:10px;line-height:1.7;margin:4px 0 10px}.landing-copy h1{font-size:23px;letter-spacing:.08em;margin-bottom:10px}.landing-copy .landing-intro{font-size:12px;line-height:1.9;margin-bottom:18px}.landing-actions{gap:10px}.landing-button{padding:11px 14px;font-size:11px;flex:1;min-width:135px;max-width:220px}.landing-dots{margin-top:25px}}
+@media(max-width:380px){.landing-actions{flex-direction:column;align-items:center}.landing-button{width:100%;min-width:0;max-width:280px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.landing-button,.work{transition:none}}
+
+/* Accessible collapsible mobile navigation */
+.menu-toggle{display:none;border:1px solid #d9bfd4;background:#fff8fc;color:#52638d;border-radius:24px;padding:9px 14px;font:700 12px Georgia,serif;letter-spacing:.06em;min-height:42px;cursor:pointer}
+.menu-toggle span{font-size:15px;margin-right:5px}
+@media (max-width:750px){
+ .top{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px}
+ .top .brand{font-size:14px;white-space:normal;max-width:250px;line-height:1.5}
+ .top .brand small{font-size:10px;line-height:1.5}
+ .teacup{font-size:17px}
+ .menu-toggle{display:inline-flex;align-items:center;gap:3px}
+ .top .nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding:5px 0 6px;border-top:1px solid #eadce6;margin-top:5px}
+ .top .nav[data-open="true"]{display:flex}
+ .top .nav a{display:block;min-height:43px;padding:13px 8px;font-size:12px;border-bottom:1px solid #f1e7ef}
+ .top .nav a.current{border-bottom:1px solid #d4b7cb;color:#7c6eaa;background:#f8edf5}
+}
+.home-work-link{display:block;text-decoration:none;color:inherit;min-width:0}.home-work-link:focus-visible{outline:3px solid #718cbe;outline-offset:4px}.home-work-link .work{height:100%}
+/* Final polish: working shared footer & accessible keyboard navigation */
+.skip-link{position:absolute;left:10px;top:-80px;z-index:100;background:#fff;color:#425985;padding:10px 16px;border:2px solid #738ac0;border-radius:6px}
+.skip-link:focus{top:8px}
+footer.bottom .footer-legal{flex:0 0 100%;width:100%;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 20px;border-top:1px solid #ffffff61;padding:15px 8px 3px;color:#f1e9f7;font-size:11px;line-height:1.75}
+footer.bottom .footer-legal a{color:#f9f4ff;text-decoration:underline;text-decoration-color:#ffffff75;text-underline-offset:3px}
+.more{width:max-content;max-width:100%;margin:35px auto 0;text-decoration:none;min-height:44px;padding:8px 15px;border-radius:30px}
+.more:hover{background:#f3eaf1}
+a:focus-visible,button:focus-visible{outline:3px solid #8ba1cf;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.work{transition:none}}
+
+/* HOME: faithful interpretation of user's first MoMorie Kissa concept art.
+   Illustrations are cropped from the user-provided original moodboard; all links/text remain semantic HTML. */
+body{background:repeating-linear-gradient(45deg,#f4e6ec 0,#f4e6ec 12px,#f6eff6 12px,#f6eff6 24px)}
+.site{max-width:1220px;border-inline:1px solid #e9d8e5}
+.top{min-height:70px;padding:15px 40px;border-bottom:1px solid #dfcedb;background:#fffcf9}
+.top .brand{color:#263c72}
+.top .brand small{font-size:10px;color:#8278a4}
+.nav a{color:#334575}
+.scallop{height:22px;background:radial-gradient(ellipse 50% 100% at 50% 0%,#788ebd 98%,transparent 100%) 0 0/52px 22px repeat-x,repeating-linear-gradient(90deg,#e7bed6 0 26px,#b9cce8 26px 52px)}
+.reference-landing{padding:0 !important;margin:0;text-align:left !important;min-height:0 !important;background:linear-gradient(180deg,#fffaf8,#faf5fa) !important;border-bottom:1px solid #e5d1dc}
+.reference-landing:before,.reference-landing:after{display:none}
+.reference-paper{position:relative;min-height:443px;display:grid;grid-template-columns:15% 40% 45%;align-items:center;background:radial-gradient(ellipse at 25% 45%,#fffdf8 3%,transparent 70%),linear-gradient(120deg,#fff9f5,#f8f0f8 70%,#eee8f6);overflow:hidden}
+.reference-paper:before{content:'';position:absolute;inset:0;opacity:.2;pointer-events:none;background-image:radial-gradient(#bd98b0 0.8px,transparent 1px);background-size:8px 8px;z-index:1}
+.reference-paper:after{content:'✧　　✦';position:absolute;top:30px;left:42%;font-size:18px;color:#a294b8;opacity:.72;z-index:2;pointer-events:none}
+.reference-tag{grid-column:1;align-self:stretch;display:flex;align-items:stretch;overflow:hidden;z-index:2}
+.reference-tag img{width:100%;height:100%;object-fit:cover;object-position:center 49%;filter:saturate(.85);mask-image:linear-gradient(to right,#000 78%,transparent 100%)}
+.reference-copy{grid-column:2;position:relative;z-index:4;align-self:center;padding:32px 8px 39px 1px;max-width:520px}
+.reference-ribbon{display:table;white-space:nowrap;margin:0 auto 18px;padding:8px 20px;color:#435383;background:linear-gradient(#fffafa,#f6e5f0);border:1px solid #aa90ae;box-shadow:0 3px 0 #e8d5e2;border-radius:65% 28% 65% 28%/40% 50% 40% 50%;font:italic 11px Georgia,serif;letter-spacing:.09em;transform:rotate(-3deg)}
+.reference-copy h1{margin:0 !important;white-space:nowrap;color:#293e75;font-family:'Noto Serif CJK JP','Yu Mincho','Hiragino Mincho ProN',serif;font-size:clamp(31px,3.45vw,46px)!important;font-weight:900;letter-spacing:.075em;text-align:center;line-height:1.5;text-shadow:1px 1px 0 #ffffff}
+.reference-roman{text-align:center;color:#b0769f;font:italic 28px 'Brush Script MT','URW Chancery L',Georgia,serif;letter-spacing:.02em;margin-top:-6px}
+.reference-filigree{display:block;text-align:center;color:#8997bb;font-size:15px;letter-spacing:6px;margin:10px auto 5px}
+.reference-tagline{text-align:center;margin:12px 0 8px;font-size:15px;font-weight:700;letter-spacing:.12em;color:#4d608d}
+.reference-lead{text-align:center;margin:0 auto;font-size:13px;line-height:2.05;color:#465a89;letter-spacing:.035em}
+.reference-ctas{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:23px auto 0}
+.reference-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:45px;padding:10px 20px;text-align:center;border:1px solid #7184af;border-radius:100px;font:bold 13px Georgia,serif;letter-spacing:.02em;text-decoration:none;box-shadow:0 3px 0 #cbb9d5;transition:transform .18s ease}
+.reference-btn:hover{transform:translateY(-2px)}
+.reference-btn.primary{background:linear-gradient(110deg,#6b83b4,#415789);color:#fffaf9}
+.reference-btn.outline{background:#fff9fc;color:#885f88;border-color:#c59db6}
+.reference-about-link{display:block;text-align:center;color:#927fa5;font:italic 11px Georgia,serif;text-decoration:underline;text-underline-offset:3px;margin-top:16px}
+.reference-portrait{grid-column:3;align-self:stretch;overflow:hidden;position:relative;z-index:2}
+.reference-portrait img{display:block;width:100%;height:100%;max-height:460px;object-fit:cover;object-position:47% center;filter:saturate(.89);mask-image:linear-gradient(to right,transparent 0,#000 9%,#000 96%)}
+.reference-fields{background:linear-gradient(180deg,#f7eff7,#fffaf9);padding:20px 68px 26px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;border-top:1px dashed #dbc8e1}
+.reference-field{min-width:0;text-decoration:none;color:#334f87;text-align:center;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:5px;min-height:111px;padding:13px 5px;background:linear-gradient(165deg,#fcf8ff,#f0ecf7);border:1px solid #adadd3;outline:4px double #d0c9e5;outline-offset:-8px;border-radius:10px;box-shadow:0 3px 10px #988aaa16}
+.reference-field:nth-child(2){background:linear-gradient(165deg,#fff9fc,#f8e4ee);border-color:#d9acc6}
+.reference-field:nth-child(3){background:linear-gradient(165deg,#faffff,#e8f2f7);border-color:#a6bbce}
+.reference-field:nth-child(4){background:linear-gradient(165deg,#fcf9ff,#f0e6f7);border-color:#b6abdb}
+.reference-field span{font-size:27px;line-height:1;color:#7084b0}
+.reference-field strong{font:bold 15px Georgia,serif;line-height:1.25}
+.reference-field small{font-size:10px;font-weight:bold;color:#8a7a9c}
+.reference-field:hover{transform:translateY(-2px);box-shadow:0 6px 14px #988aaa26}
+.content{padding:29px 45px 52px;background:linear-gradient(#fffaf9,#fcf5fa)}
+.content .heading{margin:0 0 27px}
+.content .heading h2{font:italic 39px 'URW Chancery L',Georgia,serif;color:#445b8e}
+.content .heading p{margin:0;color:#826c9d}
+.gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.gallery:before{inset:-9px -8px}
+.gallery .work{padding:8px 8px 12px;border-radius:7px;min-height:0}
+.gallery .art{aspect-ratio:4/3}
+.gallery .work-title{font-size:13px;line-height:1.4;letter-spacing:0}
+.gallery .category{font-size:9px;letter-spacing:.07em;margin:0 0 5px}
+.gallery .foot{padding:10px 4px 0}
+.gallery .art .corner{font-size:10px}
+.more{margin:27px auto 0}
+@media(max-width:1020px){
+ .reference-paper{grid-template-columns:12% 43% 45%;min-height:385px}
+ .reference-copy h1{font-size:clamp(27px,3.6vw,38px)!important}
+ .reference-ribbon{font-size:10px;margin-bottom:14px}
+ .reference-btn{font-size:11px;padding:10px 13px}
+ .reference-fields{padding-inline:36px}
+ .reference-copy{padding-left:0}
+}
+@media(max-width:750px){
+ .top{padding:12px 16px;min-height:65px}
+ .reference-paper{display:flex;flex-direction:column;min-height:0;padding:22px 8px 0}
+ .reference-tag{display:none}
+ .reference-paper:after{top:16px;left:auto;right:16px}
+ .reference-copy{order:0;width:100%;padding:0 10px 8px;max-width:430px;text-align:center}
+ .reference-copy h1{font-size:clamp(27px,7.8vw,37px)!important;white-space:normal}
+ .reference-ribbon{font-size:9px;margin-bottom:11px;padding:7px 13px}
+ .reference-roman{font-size:26px;margin-top:-5px}
+ .reference-tagline{font-size:14px;margin:9px auto 4px}
+ .reference-lead{font-size:12px;line-height:1.75}
+ .reference-ctas{margin:14px auto 0;gap:9px}
+ .reference-btn{min-height:42px;padding:10px 15px;font-size:11px}
+ .reference-about-link{margin-top:11px}
+ .reference-portrait{order:1;align-self:center;width:min(100%,410px);height:280px;max-height:280px;margin-top:3px}
+ .reference-portrait img{height:100%;max-height:none;object-position:47% 45%;mask-image:linear-gradient(to top,transparent 0,#000 16%,#000 94%,transparent 100%)}
+ .reference-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:15px 24px 22px}
+ .reference-field{min-height:92px}
+ .reference-field strong{font-size:13px}
+ .content{padding:27px 20px 42px}
+ .content .heading h2{font-size:32px}
+ .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
+ .gallery .work{padding:7px 7px 12px}
+ .gallery .work-title{font-size:12px}
+ .gallery .category{font-size:8px}
+}
+@media(max-width:380px){.reference-ctas{flex-wrap:nowrap}.reference-btn{font-size:10px;padding:9px 10px}.reference-fields{padding-inline:15px}.reference-portrait{height:245px}}
+@media(prefers-reduced-motion:reduce){.reference-btn,.reference-field{transition:none}}
+
+/* The original user-approved MoMorie layout; entire illustrated bust is kept visible. */
+@media (min-width:751px){
+.reference-paper{grid-template-columns:14% 39% 47%;min-height:436px}
+.reference-portrait{align-self:center;height:auto;max-height:none;display:flex;align-items:center;justify-content:center;overflow:visible}
+.reference-portrait img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center center;filter:saturate(.93);-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 96%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 96%,transparent 100%)}
+}
+@media(max-width:750px){
+.reference-portrait{width:min(100%,420px);height:auto;max-height:none;overflow:visible;align-self:center;margin-top:10px}
+.reference-portrait img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 96%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 96%,transparent 100%)}
+}
+/* Reuse the original illustrated carnival streetscape without baking links into the actual navigation. */
+.town.reference-town{position:relative;box-sizing:border-box;height:171px;min-height:171px;padding:0!important;overflow:hidden;border-top:1px solid #e8d6e8;border-bottom:0;background:#fbf2f7 url('assets/reference_footer_streetscape.webp') center center / 100% 100% no-repeat}
+.town.reference-town:before,.town.reference-town:after{content:none!important}
+.reference-town .town-nav{position:absolute;z-index:3;left:50%;bottom:11px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 30px);min-height:42px;padding:5px 23px;background:#fffbf6;border:1px solid #bea5b7;box-shadow:0 2px 0 #d6bed4,0 0 0 3px #fffcf890;border-radius:100px;display:flex;align-items:center;justify-content:center;gap:clamp(8px,1.65vw,24px);white-space:nowrap}
+.reference-town .town-nav a{font:600 clamp(11px,1.2vw,14px) Georgia,'Yu Mincho',serif;text-decoration:none;color:#334779;padding:8px 0;min-height:32px;display:flex;align-items:center}
+.reference-town .town-nav span{color:#a484a9;font-size:10px}
+.reference-town .town-nav a:hover,.reference-town .town-nav a:focus-visible{color:#a26a97;text-decoration:underline;text-underline-offset:4px}
+.bottom.reference-bottom{background:#334978;color:#fdf7fc;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;min-height:79px;padding:17px 42px 12px;border:0;text-align:left}
+.reference-bottom .footer-brand{display:flex;align-items:center;gap:10px;font-size:21px;line-height:1.1}
+.reference-bottom .footer-brand div{display:flex;flex-direction:column;gap:4px}
+.reference-bottom .footer-brand strong{font-size:15px;letter-spacing:.045em;color:#fffaf7}
+.reference-bottom .footer-brand small{display:block;font:10px Georgia,serif;color:#eee7fb;letter-spacing:.04em}
+.reference-bottom a{color:#fff8f9;text-decoration:none}
+.reference-bottom .footer-social{display:flex;justify-content:flex-end;align-items:center;gap:16px;white-space:nowrap;font:12px Georgia,serif}
+.reference-bottom .footer-social a{padding:7px 0;min-height:32px;display:inline-flex;align-items:center}
+.reference-bottom .footer-legal{box-sizing:border-box;flex:0 0 100%;width:100%;justify-content:center;display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin-top:4px;padding:11px 0 1px;border-top:1px solid #ffffff3a;font-size:11px;color:#f8f2fa}
+.reference-bottom .footer-legal a{color:#fdf9ff;text-decoration:underline;text-decoration-color:#ffffff66;text-underline-offset:3px}
+.reference-bottom a:hover,.reference-bottom a:focus-visible{color:#f4cfe9}
+@media(max-width:750px){
+.town.reference-town{height:168px;min-height:168px;background-size:auto 168px;background-position:center center}
+.reference-town .town-nav{max-width:calc(100% - 22px);min-height:39px;bottom:8px;padding:5px 10px;gap:clamp(5px,1.6vw,10px)}
+.reference-town .town-nav a{font-size:10px;padding:7px 0;min-height:30px}
+.reference-town .town-nav span{font-size:8px}
+.bottom.reference-bottom{padding:18px 15px 14px;justify-content:center;text-align:center;gap:8px 14px}
+.reference-bottom .footer-brand{justify-content:center;flex-basis:100%}
+.reference-bottom .footer-social{justify-content:center;width:100%}
+.reference-bottom .footer-legal{gap:6px 13px;font-size:10px}
+}
+@media(max-width:375px){.reference-town .town-nav{gap:5px;padding-inline:8px}.reference-town .town-nav a{font-size:9px}.reference-town .town-nav span{font-size:7px}}
+
+/* HOME: user-supplied illustration. This portrait is not a generated replacement. */
+.reference-paper{min-height:492px;background:radial-gradient(circle at 81% 45%, #e5ebf9 0,#f6eef8 38%,transparent 59%),radial-gradient(circle at 20% 63%, #fffdf6 5%, transparent 69%),linear-gradient(120deg,#fff9f5,#f8f0f8 70%,#eee8f6)}
+.reference-portrait{position:relative;isolation:isolate;min-height:430px;overflow:visible!important;align-self:center;display:flex;align-items:center;justify-content:center}
+.reference-portrait:before{content:"";position:absolute;z-index:0;right:4%;top:13%;width:41%;height:59%;border:4px double #8497bc;border-bottom:6px solid #8d9fc1;border-radius:48% 48% 5% 5% / 31% 31% 5% 5%;background:radial-gradient(circle at 67% 24%,#fff0ba 0 15px,transparent 16px),linear-gradient(155deg,#bacde9dd,#e8dffa99 72%,#fae7e8af);box-shadow:0 0 0 5px #fef9fa99,0 7px 22px #6679aa24,inset 0 0 0 3px #fff7fe99;opacity:.87}
+.reference-portrait:after{content:"✧   ✦";position:absolute;z-index:0;top:12%;left:4%;font-size:27px;color:#aaa0ca;letter-spacing:1.6em;opacity:.7;pointer-events:none}
+.reference-portrait img{display:block;position:relative;z-index:2;width:auto;max-width:96%;height:auto;max-height:475px;object-fit:contain;object-position:center;filter:none;-webkit-mask-image:none!important;mask-image:none!important}
+.reference-paper .reference-copy{position:relative;z-index:3}
+@media (min-width:751px){.reference-paper{grid-template-columns:14% 39% 47%;min-height:505px}.reference-portrait{height:auto;max-height:none;min-height:475px}.reference-portrait img{max-height:480px;width:auto;max-width:99%;height:auto}}
+@media (max-width:750px){.reference-paper{padding-bottom:0;min-height:0}.reference-portrait{width:min(100%,450px);min-height:300px;max-height:none;height:auto;margin:2px auto 0}.reference-portrait img{width:86%;height:auto;max-width:390px;max-height:342px;object-fit:contain}.reference-portrait:before{right:13%;width:34%;height:65%;top:7%}.reference-portrait:after{left:10%;top:6%;font-size:18px}}
+@media (max-width:380px){.reference-portrait{min-height:265px;height:auto}.reference-portrait img{max-height:305px}}
+
+
+/* Text over the soft paper must remain legible on mobile and desktop. */
+.reference-copy .reference-tagline{font-size:16px;color:#384d7e;font-weight:750;letter-spacing:.08em}
+.reference-copy .reference-lead{font-size:14px;color:#40517c;line-height:1.95;font-weight:600;letter-spacing:.03em}
+.reference-copy .reference-about-link{font-size:12px;color:#705d88}
+@media(max-width:750px){.reference-copy .reference-tagline{font-size:14px}.reference-copy .reference-lead{font-size:12px;line-height:1.85}.reference-copy .reference-about-link{font-size:11px}}
+</style><meta content="noindex,nofollow" name="robots"/><style id="momorie-top-footer-revision">
+/* 2026-12-28 TOP + FOOTER refresh: preserve user's artwork and existing layout */
+:root { --momorie-ink:#344a80; --momorie-blush:#b683a4; --momorie-paper:#fffaf6; }
+.site .top, .site .topbar {
+ background: linear-gradient(110deg,#fffaf5 0%,#fffafc 52%,#f8eff7 100%)!important;
+ box-shadow: inset 0 3px 0 #f3e8ec,inset 0 -3px 0 #faf2f7,0 3px 10px #4a567811;
+ border-bottom: 1px solid #d4c4df!important;
+ position:relative;z-index:20;
+}
+.site .top:before,.site .topbar:before{
+ content:"";position:absolute;pointer-events:none;inset:6px;border:1px solid #dcd1df8c;
+ border-radius:6px;z-index:-1;
+}
+.site .brand,.site .brand .name{color:#354a80!important;text-shadow:0 1px #fff;}
+.site .nav a,.site .about-nav a{letter-spacing:.08em}
+.site .nav a.current,.site .about-nav a.sel {color:#354a80!important;text-decoration:none;position:relative}
+.site .nav a.current:after,.site .about-nav a.sel:after {content:"✦";color:#b289b0;position:absolute;bottom:-3px;left:50%;transform:translateX(-50%);font-size:9px}
+/* Hero is left-hand announcement + customer's original art, never redrawn */
+.reference-landing{padding:0!important;border-bottom:0!important}
+.reference-paper{
+ position:relative;min-height:560px!important;
+ background:
+   radial-gradient(ellipse at 19% 85%,#f7dce8a8,transparent 37%),
+   radial-gradient(ellipse at 80% 30%,#e7e4fbd9,transparent 58%),
+   repeating-linear-gradient(0deg,transparent 0px,transparent 28px,#d6c9dd19 29px,#d6c9dd19 30px),
+   linear-gradient(105deg,#fffaf5 0%,#fff9f8 42%,#eee8f8 100%)!important;
+ box-shadow: inset 0 -6px #fff7f9, inset 0 6px #fffef9;
+}
+.reference-paper:before{background-image:radial-gradient(#b9a1bb 0.6px,transparent 1px)!important;background-size:11px 11px!important;opacity:.13!important}
+.reference-paper:after{content:"✧　 ✦　 ✧"!important;left:40%!important;top:24px!important;letter-spacing:1em;font-size:15px!important;opacity:.5!important}
+.reference-copy {padding-block:42px 44px!important;position:relative}
+.reference-ribbon{font-size:12px!important;letter-spacing:.14em!important;transform:rotate(-2deg);padding:9px 22px!important;border-radius:12px 65px 18px 65px!important}
+.reference-copy h1{font-size:clamp(32px,3.65vw,49px)!important;line-height:1.4;text-shadow:0 2px #fff}
+.reference-roman{font-size:clamp(21px,2.1vw,31px)!important;color:#b17a9f!important}
+.reference-tagline{font-size:18px!important;font-weight:700;color:#405888!important;letter-spacing:.11em}
+.reference-lead{font-size:14px!important;line-height:2!important}
+.reference-ctas{margin-top:25px}
+.reference-about-link{font-size:12px!important;text-decoration:none!important;border-bottom:1px dashed #b890b2;padding-bottom:3px}
+.reference-portrait{isolation:isolate;min-height:530px!important;margin:0!important}
+.reference-portrait:before{
+ right:9%!important;top:12%!important;width:47%!important;height:68%!important;
+ border:6px double #8196c4!important;
+ background:radial-gradient(circle at 70% 24%,#fff0bb 0 17px,transparent 18px),
+    linear-gradient(150deg,#adbfe3b8,#ebe8fb 65%,#f8e5edb5)!important;
+ box-shadow:0 0 0 10px #fef4fab3,0 3px 18px #6376ac25,inset 0 0 0 2px #fff!important;
+}
+.reference-portrait:after{content:"✧  ✦"!important;left:2%!important;top:16%!important;letter-spacing:.6em!important;opacity:.67!important}
+.reference-portrait img{
+ max-width:98%!important;max-height:516px!important;width:auto!important;height:auto!important;
+ object-fit:contain!important;filter:none!important;mix-blend-mode:normal!important;
+}
+.momo-glass{position:absolute;right:3%;bottom:10%;width:78px;height:144px;z-index:1;pointer-events:none;filter:drop-shadow(2px 3px 1px #6c699629)}
+.momo-glass .soda{position:absolute;left:5px;bottom:11px;width:62px;height:91px;border:3px solid #667fa9;border-radius:8px 8px 20px 20px;transform:perspective(100px) rotateX(-5deg);background:linear-gradient(110deg,#afdcf1 0%,#4b91c4 46%,#247bbb 60%,#98d4f5 100%);box-shadow:inset 5px 0 7px #d1f6ff9a,inset -5px -1px 5px #366db94d}
+.momo-glass .soda:after{content:"";position:absolute;top:13px;left:9px;width:10px;height:56px;border-left:2px solid #f7ffffaa;transform:rotate(8deg)}
+.momo-glass .cream{position:absolute;left:3px;top:17px;width:68px;height:50px;border-radius:50% 50% 28% 30%;background:radial-gradient(ellipse at 50% 18%,#fff,#fff2f6 55%,#ded6e7 100%);border-bottom:3px solid #dfc5d5}
+.momo-glass .cherry{position:absolute;left:40px;top:14px;width:17px;height:17px;border-radius:50%;background:#cb6b86;box-shadow:inset 3px 2px 0 #f6c6cd}
+.momo-glass .straw{position:absolute;left:54px;top:4px;width:4px;height:65px;background:#638bbe;transform:rotate(17deg);border-radius:4px}
+.momo-glass .foot{position:absolute;left:35px;bottom:0;width:5px;height:18px;background:#7089b1;box-shadow:0 3px 0 2px #9db1cc}
+.momo-glass:before{content:"✧";position:absolute;left:-15px;top:65px;color:#8b9fd4;font-size:24px}
+.entrance-stamp{position:absolute;z-index:3;right:8%;bottom:8px;font:italic 12px Georgia,serif;letter-spacing:.12em;color:#6d7fab;opacity:.75;pointer-events:none}
+.reference-fields{border-top:4px double #deccda!important;background:linear-gradient(#fcf4f9,#fff9fb)!important;padding-block:25px 29px!important}
+/* Shared nostalgic cityscape footer: sides from the approved reference, center is HTML text (not baked art). */
+.site .town.reference-town {
+ height:210px!important;min-height:210px!important;background:
+    repeating-linear-gradient(0deg,#c4cee228 0,#c4cee228 2px,transparent 2px,transparent 16px),
+    repeating-linear-gradient(90deg,#a7badb16 0,#a7badb16 2px,transparent 2px,transparent 16px),
+    linear-gradient(#fff4f8,#eaf0fb)!important;
+ overflow:hidden!important;border-top:6px double #f6e4ed!important;position:relative;
+}
+.reference-town .skyline-side{position:absolute;bottom:0;height:155px;width:38%;background-repeat:no-repeat;background-size:contain;opacity:.91;z-index:1;pointer-events:none}
+.reference-town .skyline-side.left{left:-2%;background-image:url('assets/skyline_left.webp');background-position:bottom left;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 57%,transparent 98%);mask-image:linear-gradient(90deg,#000 0%,#000 57%,transparent 98%)}
+.reference-town .skyline-side.right{right:-2%;background-image:url('assets/skyline_right.webp');background-position:bottom right;-webkit-mask-image:linear-gradient(270deg,#000 0%,#000 57%,transparent 98%);mask-image:linear-gradient(270deg,#000 0%,#000 57%,transparent 98%)}
+.reference-town .town-heading{position:absolute;z-index:3;left:50%;top:18px;transform:translateX(-50%);min-width:250px;text-align:center;padding:8px 28px 5px;background:#fffaf5ef;border:1px solid #caaec3;border-radius:42% 42% 22px 22px / 30% 30% 15px 15px;box-shadow:0 3px 0 #e9cfdd,0 0 0 4px #fff9f398}
+.town-heading .town-title{font:italic bold clamp(20px,2.2vw,30px) Georgia,serif;color:#455a91;letter-spacing:.045em}
+.town-heading .town-sub{display:block;margin-top:2px;font-size:11px;letter-spacing:.16em;font-weight:600;color:#856b95}
+.reference-town .town-nav{bottom:16px!important;min-height:42px!important;background:#fffcf6f7!important;box-shadow:0 1px 0 #c7a8c2,0 0 0 5px #ffffffb2!important;}
+.reference-town .town-nav a{font-size:13px!important}
+.site .bottom.reference-bottom{min-height:104px;box-sizing:border-box;padding:19px 45px!important;background:linear-gradient(110deg,#304577,#394f84 60%,#304577)!important;gap:12px 24px!important}
+.bottom.reference-bottom .footer-brand strong{font-size:17px!important}
+.bottom.reference-bottom .footer-brand small{font-size:11px!important}
+.bottom.reference-bottom .footer-social{gap:10px!important}
+.bottom.reference-bottom .footer-social a{border:1px solid #ffffff6b;border-radius:30px;padding:9px 15px!important;min-height:41px!important;font-size:12px}
+.bottom.reference-bottom .footer-legal{font-size:12px!important;gap:10px 23px!important;margin-top:7px!important;padding-top:13px!important}
+.site .bottom.reference-bottom a:focus-visible,.site .reference-town a:focus-visible{outline:3px solid #ffdda7;outline-offset:3px;border-radius:4px}
+@media(max-width:900px) and (min-width:751px){.reference-paper{grid-template-columns:13% 42% 45%}.reference-copy h1{font-size:32px!important}.reference-portrait img{max-height:440px!important}.momo-glass{transform:scale(.74);transform-origin:bottom right}}
+@media(max-width:750px){
+ .reference-paper{min-height:0!important}
+ .reference-copy{padding:27px 20px 13px!important}
+ .reference-copy h1{font-size:clamp(30px,9vw,39px)!important}
+ .reference-tagline{font-size:15px!important}
+ .reference-lead{font-size:12px!important}
+ .reference-portrait{min-height:0!important;padding:3px 0 24px!important;max-height:none!important}
+ .reference-portrait img{max-height:380px!important;width:min(88%,375px)!important;max-width:375px!important}
+ .reference-portrait:before{top:13%!important;right:16%!important;width:43%!important;height:68%!important}
+ .momo-glass{right:9%;bottom:14%;transform:scale(.68);transform-origin:bottom right}
+ .entrance-stamp{right:13%;bottom:4px;font-size:10px}
+ .reference-fields{padding:19px 18px!important}
+ .site .town.reference-town{height:203px!important;min-height:203px!important}
+ .reference-town .skyline-side{width:45%;height:119px;background-size:auto 111px}
+ .reference-town .skyline-side.left{left:-8%}
+ .reference-town .skyline-side.right{right:-8%}
+ .reference-town .town-heading{top:15px;min-width:210px;padding:7px 20px 3px}
+ .town-heading .town-title{font-size:22px}
+ .town-heading .town-sub{font-size:9px}
+ .reference-town .town-nav{bottom:11px!important;max-width:calc(100% - 26px)!important;min-height:43px!important;flex-wrap:wrap!important;gap:4px 11px!important;padding:6px 13px!important;white-space:normal!important}
+ .reference-town .town-nav a{font-size:10px!important;min-height:25px!important;padding:4px 0!important}
+ .reference-town .town-nav span{font-size:8px}
+ .site .bottom.reference-bottom{padding:18px 18px 15px!important;justify-content:center;text-align:center}
+ .bottom.reference-bottom .footer-brand{justify-content:center;flex-basis:100%}
+ .bottom.reference-bottom .footer-social{justify-content:center!important;flex-basis:100%}
+ .bottom.reference-bottom .footer-legal{gap:11px 15px!important;margin-top:0!important;padding-top:13px!important}
+}
+@media(max-width:360px){.reference-town .town-nav{gap:3px 7px!important}.reference-town .town-nav a{font-size:9px!important}.momo-glass{right:4%}}
+@media(prefers-reduced-motion:no-preference){.reference-field,.reference-btn,.footer-social a{transition:transform .2s ease,box-shadow .2s ease}.reference-btn:hover,.footer-social a:hover{transform:translateY(-2px)}}
+</style><style id="momorie-watercolor-reference">
+
+/* Latest watercolor cafe reference — common header/footer */
+:root{--momo-navy:#2e416e;--momo-paper:#faf3eb}
+.site .top,.site .topbar{background:linear-gradient(100deg,#fbf4eb,#fcf6f1 53%,#f9f0ef)!important;border-bottom:1px solid #a6a0b2!important;box-shadow:inset 0 0 0 4px #f5e9e58c!important}
+.site .top:before,.site .topbar:before{inset:6px;border:1px solid #bcb0b9!important;border-radius:0!important}
+.site .brand,.site .brand .name{color:#2c3e70!important}
+.site .nav a,.site .about-nav a{color:#303f70!important;letter-spacing:.025em!important}
+.site .nav a.current:after,.site .about-nav a.sel:after{content:"●";color:#354675;bottom:-4px;font-size:8px}
+.site .scallop{height:23px!important;background:radial-gradient(ellipse 23px 22px at 23px 0,#8394bc 98%,transparent 100%) 0 0/92px 23px repeat-x,radial-gradient(ellipse 23px 22px at 69px 0,#d6aabd 98%,transparent 100%) 0 0/92px 23px repeat-x,#faf2e9!important}
+.site .town.reference-town{background:repeating-linear-gradient(0deg,#b6c3df27 0 9px,transparent 9px 20px),repeating-linear-gradient(90deg,#b6c3df23 0 9px,transparent 9px 20px),#fbf3ed!important;border-top:5px double #b0aec5!important}
+.site .reference-town .town-heading{border-radius:6px 6px 12px 12px!important;background:#faf2e8!important;border:3px double #9085a7!important;box-shadow:0 3px 0 #d1b8c7}
+.site .reference-town .town-nav{border:3px double #a5a1ba!important;background:#fbf4ec!important;border-radius:8px!important}
+.site .bottom.reference-bottom{background:#334977!important;border-top:4px double #a2afd0!important}
+
+/* HOME only: faithfully place the reference's decoration around the original illustration.
+   The source is used only for decorative regions; interface text is live HTML. */
+body{background:#ece6e7}
+.site{width:min(100%,1560px)!important;max-width:1560px!important;border-inline:1px solid #c6b8c2}
+.site .top{min-height:80px;padding:12px clamp(28px,6.3vw,92px)!important;gap:26px}
+.top .brand{font-size:clamp(17px,1.65vw,23px)!important;letter-spacing:.13em;line-height:1.5;white-space:nowrap}
+.top .brand small{font:600 11px Georgia,serif!important;color:#3e507a;letter-spacing:.13em;margin-left:34px;margin-top:1px}
+.top .teacup{display:inline-block;width:39px;height:28px;vertical-align:middle;color:transparent;font-size:0;background:url('assets/momorie_new_reference.webp') no-repeat;background-size:1210px auto;background-position:-76px -27px;margin-right:7px}
+.top .nav{gap:clamp(19px,3.4vw,49px);font:600 16px Georgia,serif;flex-wrap:nowrap;padding-right:22px}
+.top .nav a{min-height:35px;padding:8px 0;white-space:nowrap}
+.top .nav a.current{border-bottom:2px solid #364b7b}
+.top:after{content:"";position:absolute;top:0;right:2.9%;width:21px;height:113px;background:#6d82b1;border-inline:4px double #c0c6df;clip-path:polygon(0 0,100% 0,100% 100%,50% 87%,0 100%);pointer-events:none;opacity:.87}
+.reference-landing{background:#f9f2eb!important}
+.reference-paper{min-height:clamp(430px,36vw,540px)!important;display:grid!important;grid-template-columns:13.5% 31.5% 31.5% 23.5%!important;align-items:center;isolation:isolate;
+background:radial-gradient(ellipse at 75% 60%,#f5e5e5 0,transparent 47%),radial-gradient(ellipse at 26% 20%,#fdf8ef 0,transparent 62%),#fbf2eb!important;box-shadow:none!important;overflow:hidden}
+.reference-paper:before{background-image:radial-gradient(#ad93a12e .75px,transparent .9px)!important;background-size:6px 7px!important;opacity:.43!important}
+.reference-paper:after{content:"✦" !important;top:35px!important;left:45%!important;color:#b89a6e;letter-spacing:normal!important;font-size:28px!important;opacity:.8!important}
+.reference-tag{grid-column:1;width:100%;height:100%;overflow:visible;align-self:center;display:block!important;position:relative;z-index:2}
+.reference-tag img{display:none}
+.reference-tag:before{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background:url('assets/momorie_new_reference.webp') no-repeat;background-size:746% auto;background-position:left 34%;mask-image:linear-gradient(to right,#000 85%,transparent 100%)}
+.reference-copy{grid-column:2;z-index:4;max-width:none;padding:24px 6px 22px!important;text-align:center;align-self:center}
+.reference-ribbon{position:relative;border:2px double #a28ca8!important;background:#f5e5e7!important;color:#334574!important;box-shadow:0 2px 0 #e4cbd7!important;border-radius:50% 50% 10px 10px/22% 22% 6px 6px!important;transform:rotate(-2deg);font-style:normal!important;font-weight:700!important;font-size:clamp(10px,.95vw,14px)!important;letter-spacing:.07em!important;padding:9px 18px!important;margin:0 auto 13px!important;max-width:100%}
+.reference-copy h1{font-size:clamp(29px,3.65vw,54px)!important;color:#2d416f!important;letter-spacing:.075em!important;line-height:1.35;text-shadow:0 1px #fff}
+.reference-roman{font:italic 30px 'URW Chancery L','Brush Script MT',Georgia,serif!important;color:#aa7296!important;margin-top:0!important;font-size:clamp(22px,2.4vw,36px)!important}
+.reference-filigree{font-size:17px;color:#7182ac;letter-spacing:2px;margin-block:12px 8px}
+.reference-tagline{font-size:clamp(13px,1.25vw,18px)!important;color:#344775!important}
+.reference-lead{font-size:clamp(12px,1.17vw,16px)!important;line-height:1.9!important;color:#344775!important;letter-spacing:.04em}
+.reference-ctas{gap:10px;margin-top:22px}
+.reference-btn{font-size:clamp(12px,1.25vw,17px)!important;min-height:48px;box-shadow:0 2px 0 #b3a3b7!important;padding:10px clamp(13px,1.6vw,24px)!important}
+.reference-btn.primary{background:#536b9f!important;border:2px solid #405782!important}
+.reference-btn.outline{background:#fcf4ef!important;border:2px solid #ae81a2!important}
+.reference-about-link{display:none}
+.reference-portrait{grid-column:3;min-height:0!important;align-self:center;position:relative;z-index:3;overflow:visible!important;padding:6px 0!important;margin:0!important;height:auto!important;width:100%!important}
+.reference-portrait:before{content:""!important;top:9%!important;left:13%!important;right:auto!important;width:76%!important;height:81%!important;background:linear-gradient(125deg,#d3dded80,#f7e2e6c7 53%,#e8dcea)!important;border:9px dotted #f9f2e8!important;border-radius:0!important;box-shadow:0 0 0 1px #cfbfca!important;transform:rotate(-4deg)}
+.reference-portrait:after{display:none!important}
+.reference-portrait img{width:100%!important;height:auto!important;max-width:100%!important;max-height:clamp(394px,34vw,520px)!important;object-fit:contain!important;filter:none!important;position:relative;z-index:2}
+.cafe-still-life{position:relative;grid-column:4;align-self:center;width:100%;aspect-ratio:422/535;background:url('assets/momorie_new_reference.webp') no-repeat;background-size:396.21% auto;background-position:right 32.1%;mask-image:linear-gradient(to right,transparent,#000 8%,#000 100%);z-index:1}
+.reference-fields-block{position:relative;background:repeating-linear-gradient(90deg,#c7d5e52f 0 15px,transparent 15px 30px),repeating-linear-gradient(0deg,#c7d5e527 0 15px,transparent 15px 30px),#fbf3ed;border-top:2px solid #d2c2c9;padding:13px 0 20px}
+.fields-heading{text-align:center;color:#324777;margin:0 auto 4px}
+.fields-heading h2{font:italic 42px 'URW Chancery L',Georgia,serif;margin:0;line-height:1.1}
+.fields-heading h2:before,.fields-heading h2:after{content:"── ✦";font:16px Georgia,serif;margin-inline:16px;color:#8192b6;vertical-align:middle}
+.fields-heading h2:after{content:"✦ ──"}
+.fields-heading p{margin:4px 0 0;font-size:12px;font-weight:bold;letter-spacing:.15em}
+.reference-fields{border:none!important;background:transparent!important;padding:15px clamp(28px,8vw,120px) 8px!important;gap:18px}
+.reference-field{min-height:128px!important;border-radius:3px!important;border:2px solid #8190b5!important;outline:3px double #8190b5!important;outline-offset:-8px;box-shadow:2px 3px 1px #9d94ad45;position:relative;background:#eef0f7dc!important}
+.reference-field:nth-child(2){background:#f8e7eddc!important;border-color:#c28aa7!important;outline-color:#c28aa7!important}
+.reference-field:nth-child(3){background:#eaf3f6dc!important;border-color:#82a7ba!important;outline-color:#82a7ba!important}
+.reference-field:nth-child(4){background:#eee7f6dc!important;border-color:#a396c4!important;outline-color:#a396c4!important}
+.reference-field:before,.reference-field:after{content:"✦";color:#a5a0be;position:absolute;font-size:14px;top:11px;left:13px}
+.reference-field:after{top:auto;left:auto;right:13px;bottom:11px}
+.reference-field span{font-size:30px;color:#4f6397}
+.reference-field strong{font-size:clamp(13px,1.5vw,22px)}
+.reference-field small{font-size:11px;color:#354774}
+@media(min-width:751px) and (max-width:1000px){
+ .site .top{padding:11px 25px!important;gap:10px}.top .nav{gap:18px;font-size:13px}.top .brand small{margin-left:0}
+ .reference-paper{grid-template-columns:11% 36% 34% 19%!important;min-height:385px!important}.reference-copy h1{font-size:clamp(26px,3.7vw,38px)!important}.reference-portrait img{max-height:350px!important}.reference-ribbon{padding:7px 11px!important}.reference-btn{font-size:12px!important;padding:10px 13px!important}
+}
+@media(max-width:750px){
+ .site .top{padding:14px 16px!important;min-height:68px;gap:7px}.top .brand{font-size:15px!important;letter-spacing:.07em!important}.top .brand small{font-size:9px!important;margin-left:26px}.top .teacup{width:24px;height:20px;background-size:820px auto;background-position:-51px -18px;margin-right:4px}.top:after{display:none}.top .nav{padding-right:0;gap:0}.top .nav a{font-size:13px}
+ .reference-paper{display:grid!important;grid-template-columns:1fr!important;min-height:0!important;padding:12px 12px 0!important}
+ .reference-tag{display:none!important}
+ .reference-copy{grid-column:1;grid-row:1;padding:17px 8px 3px!important;margin:auto;width:100%;max-width:440px!important}.reference-copy h1{font-size:clamp(30px,8.7vw,42px)!important;white-space:nowrap}.reference-roman{font-size:28px!important}
+ .reference-ribbon{padding:7px 15px!important;font-size:10px!important;margin-bottom:10px!important}.reference-filigree{margin-block:8px 4px}.reference-tagline{font-size:15px!important;margin-top:6px}.reference-lead{font-size:13px!important}
+ .reference-ctas{margin-top:17px;gap:9px;flex-wrap:wrap}.reference-btn{min-height:43px;padding:9px 17px!important;font-size:13px!important}
+ .reference-paper:after{left:88%!important;top:65px!important;opacity:.5!important;font-size:19px!important}
+ .reference-portrait{grid-column:1;grid-row:2;width:min(76%,325px)!important;justify-self:start;align-self:end;min-height:0!important;padding:7px 0 11px!important;margin:2px 0 0 0!important}
+ .reference-portrait img{width:100%!important;max-height:340px!important}
+ .cafe-still-life{grid-column:1;grid-row:2;width:35%;justify-self:end;align-self:end;margin-right:-12px;margin-bottom:3px}
+ .reference-fields-block{padding:13px 0 16px}.fields-heading h2{font-size:33px}.fields-heading h2:before,.fields-heading h2:after{font-size:12px;margin-inline:10px}.fields-heading p{font-size:10px}.reference-fields{padding:13px 16px 8px!important;gap:12px}.reference-field{min-height:99px!important}.reference-field strong{font-size:14px}.reference-field small{font-size:10px}.reference-field span{font-size:24px}
+}
+@media(max-width:370px){.top .brand{font-size:13px!important}.top .brand small{font-size:8px!important}.reference-copy h1{font-size:30px!important}.reference-btn{font-size:12px!important;padding-inline:12px!important}.reference-field strong{font-size:13px}}
+
+</style><link rel="stylesheet" href="assets/momorie-shared.css">
+</head><body><div class="site"><a class="skip-link" href="#main-content">本文へ移動</a><header class="top momorie-header"><span class="momo-corner" aria-hidden="true"></span><span class="momo-corner right" aria-hidden="true"></span>
+<a class="brand" href="index.html" aria-label="いがらしももか HOME"><span class="momo-cup" aria-hidden="true"></span><span class="momo-brand-copy"><span class="momo-brand-name">いがらしももか</span><small>Momoka Igarashi · Creative Portfolio</small></span></a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="メニューを開く" class="menu-toggle" type="button">☰ MENU</button>
+<nav aria-label="メインナビゲーション" class="nav momo-main-nav" data-open="false" id="primary-nav"><a href="index.html" class="current" aria-current="page">Home</a><a href="works.html">Works</a><a href="about.html">About</a><a href="service.html">Service</a><a href="contact.html">Contact</a></nav>
+<div class="momo-deco" aria-hidden="true"><span class="momo-header-butterfly"></span><span class="momo-header-star">✦</span></div><span class="momo-moon-ribbon" aria-hidden="true"></span></header><div class="scallop momorie-awning" aria-hidden="true"></div><section aria-labelledby="landing-title" class="hero landing-hero reference-landing" id="top">
+  <div class="reference-paper">
+    <div class="reference-tag" aria-hidden="true"><img src="assets/reference_hanging_tag.webp" alt=""></div>
+    <div class="reference-copy">
+      <span class="reference-ribbon">WELCOME TO MY PORTFOLIO</span>
+      <h1 id="landing-title">いがらしももか</h1>
+      <div class="reference-roman">Momoka Igarashi</div>
+      <div class="reference-filigree" aria-hidden="true">──── ♢ ────</div>
+      <p class="reference-tagline">世界観を、かたちに。</p>
+      <p class="reference-lead">イラストも、デザインも、映像も。<br>想いや物語を、わたしらしいかたちに。</p>
+      <div class="reference-ctas">
+        <a class="reference-btn primary" href="works.html">✦ View Works <span aria-hidden="true">›</span></a>
+        <a class="reference-btn outline" href="about.html">✧ About Me <span aria-hidden="true">›</span></a>
+      </div>
+      <a href="about.html" class="reference-about-link">About Me — いがらしももかについて</a>
+    </div>
+    <div class="reference-portrait" aria-label="ももか本人のオリジナルイラストと、モモリエ喫茶の装飾">
+      <img src="assets/momoka_home_art.png" alt="作者が描いた、青いベレー帽・紺色の髪・ネクタイと二匹の蝶のオリジナルイラスト" fetchpriority="high" width="1240" height="1400">
+    </div>
+    <div class="cafe-still-life" aria-hidden="true"></div>
+  </div>
+  <div class="reference-fields-block"><div class="fields-heading"><h2>Works</h2><p>制作ジャンル</p></div>
+  <div class="reference-fields" aria-label="制作サービスのジャンル">
+    <a href="service.html#illustration" class="reference-field"><span class="field-illustration" aria-hidden="true">✎</span><strong>Illustration</strong><small>イラスト</small></a>
+    <a href="service.html#graphic" class="reference-field"><span class="field-graphic" aria-hidden="true">❖</span><strong>Graphic Design</strong><small>グラフィックデザイン</small></a>
+    <a href="service.html#web" class="reference-field"><span class="field-web" aria-hidden="true">▣</span><strong>Web Design</strong><small>Webデザイン</small></a>
+    <a href="service.html#movie" class="reference-field"><span class="field-movie" aria-hidden="true">▷</span><strong>Movie &amp; Video</strong><small>映像制作</small></a>
+  </div></div>
+</section><main class="content" id="main-content"><div class="heading"><h2>Selected Works</h2><p>PICK UP WORKS — 4つの代表作品</p><div class="rule">✧</div></div><section aria-label="代表作品4点" class="gallery">
+<a aria-label="作品詳細を見る：シエンのオリジナルイラスト" class="home-work-link" href="work-xien.html"><article class="work"><div class="art"><img alt="シエンのオリジナルイラスト" decoding="async" loading="lazy" src="assets/xien.webp"/><span class="corner">01</span></div><div class="foot"><span class="category">ILLUSTRATION</span><h3 class="work-title">シエンのオリジナルイラスト</h3></div></article></a>
+<a aria-label="作品詳細を見る：名刺デザイン" class="home-work-link" href="work-business-card.html"><article class="work"><div class="art business"><img alt="いがらしももかの名刺デザイン" decoding="async" loading="lazy" src="assets/business-card.webp"/><span class="corner">02</span></div><div class="foot"><span class="category">GRAPHIC DESIGN</span><h3 class="work-title">名刺デザイン</h3></div></article></a>
+<a aria-label="作品詳細を見る：ウォーリー・ワート" class="home-work-link" href="work-wally-wart.html"><article class="work"><div class="art"><img alt="ウォーリー・ワートの映像作品からの一場面" decoding="async" loading="lazy" src="assets/wally-wart.jpg"/><span class="corner">03</span></div><div class="foot"><span class="category">MOVIE &amp; VIDEO</span><h3 class="work-title">ウォーリー・ワート</h3></div></article></a>
+<a aria-label="作品詳細を見る：多重露光フォトシリーズ" class="home-work-link" href="work-multiple-exposure.html"><article class="work"><div class="art photo"><img alt="観覧車とメリーゴーランドを重ねた多重露光写真" decoding="async" loading="lazy" src="assets/multiple-exposure-02.webp"/><span class="corner">04</span></div><div class="foot"><span class="category">PHOTOGRAPHY</span><h3 class="work-title">多重露光フォトシリーズ</h3></div></article></a>
+</section><a class="more" href="works.html">View All Works　↗</a></main><section aria-labelledby="service-title" class="service-section" id="service">
+<div class="service-paper">
+<div class="service-head"><span class="service-ribbon">✧ Creative Services ✧</span><h2 id="service-title">Service Menu</h2><p>あなたの世界を、ひとつずつ形に。</p></div>
+<div class="service-rows">
+<div class="service-row"><span class="service-num">01</span><span aria-hidden="true" class="service-icon">✎</span><div><h3>Illustration</h3><p>想いや物語を、一枚の絵に。</p></div></div>
+<div class="service-row"><span class="service-num">02</span><span aria-hidden="true" class="service-icon">❖</span><div><h3>Graphic Design</h3><p>伝えたい想いに、デザインの彩りを。</p></div></div>
+<div class="service-row"><span class="service-num">03</span><span aria-hidden="true" class="service-icon">▣</span><div><h3>Web Design</h3><p>世界観と使いやすさが出会う場所。</p></div></div>
+<div class="service-row"><span class="service-num">04</span><span aria-hidden="true" class="service-icon">✧</span><div><h3>Movie &amp; Video</h3><p>想いを動かし、世界に命を吹き込む。</p></div></div>
+</div>
+<p class="service-note">料金・制作条件の詳細はSERVICEページでご案内します。</p>
+<div class="service-cta"><a aria-label="SERVICEの料金表プレビューを見る" href="service.html">制作メニュー・料金を見る <span aria-hidden="true">→</span></a></div>
+</div>
+</section>
+<section aria-labelledby="about-title" class="letter-section" id="about">
+<div class="letter-paper"><div class="section-kicker">A Little Letter / From Momoka</div><h2 id="about-title">About Me</h2><h3>はじめまして、いがらしももかです。</h3>
+<p>イラスト・デザイン・映像を通して、さまざまな世界を形にする活動をしています。</p>
+<p>作品に込められた想いや、その世界ならではの魅力を丁寧に表現すること。色や形、細かな演出にも心を配りながら、見る人の心に残るものづくりを目指しています。</p>
+<p>あなたの大切な想いを形にするお手伝いができたら、うれしいです。</p>
+<div class="letter-sign">Momoka Igarashi</div>
+<a class="letter-cta" href="about.html">もっと私について知る <span aria-hidden="true">→</span></a>
+</div>
+</section>
+<section aria-labelledby="contact-title" class="contact-section" id="contact"><div class="contact-paper">
+<div aria-hidden="true" class="contact-illustration">✉　🦋</div><h2 id="contact-title">Contact</h2>
+<h3>あなたの「つくりたい」を、聞かせてください。</h3>
+<p>イラスト・デザイン・映像のご依頼やご相談を承っております。<br/>まだイメージがまとまっていなくても大丈夫。お気軽にお手紙をお寄せください。</p>
+<a aria-label="プレビュー版ではお仕事用メールを開きます" class="contact-cta" href="contact.html">お問い合わせはこちら <span aria-hidden="true">→</span></a>
+<p class="reply">通常3〜5営業日以内を目安にお返事いたします。</p>
+</div></section><div class="town reference-town momo-moonlit-town" aria-label="モモリエ喫茶のサーカス・観覧車・街並みのイラスト">
+  <div aria-hidden="true" class="skyline-side left"></div><div aria-hidden="true" class="skyline-side right"></div><div class="town-heading"><div class="town-title">✧ MoMorie Kissa ✧</div><span class="town-sub">創作と、すきなものの記録帳</span></div><nav class="town-nav" aria-label="フッターのサイト内メニュー">
+    <a href="index.html">HOME</a><span aria-hidden="true">✦</span>
+    <a href="works.html">WORKS</a><span aria-hidden="true">✦</span>
+    <a href="about.html">ABOUT</a><span aria-hidden="true">✦</span>
+    <a href="service.html">SERVICE</a><span aria-hidden="true">✦</span>
+    <a href="contact.html">CONTACT</a>
+  </nav>
+</div>
+<footer class="bottom reference-bottom momo-night-bottom">
+  <div class="footer-brand"><span aria-hidden="true">✦</span><div><strong>いがらしももか</strong><small>Momoka Igarashi · Creative Portfolio</small></div></div>
+  <div class="footer-social"><a href="https://x.com/igarashimomoka5" rel="noopener noreferrer" target="_blank" aria-label="X（デザイナーアカウント）">X</a><a href="https://www.instagram.com/igarashimomoka5/" rel="noopener noreferrer" target="_blank" aria-label="Instagram（デザイナーアカウント）">Instagram</a></div>
+  <div class="footer-legal"><a href="order-guide.html">ご依頼ガイド</a><a href="terms.html">ご依頼規約</a><a href="privacy.html">プライバシーポリシー</a><a href="legal-notice.html">特定商取引法に基づく表記</a><span>© Momoka Igarashi</span></div>
+</footer></div><script>
+(function(){
+ const btn=document.querySelector('.menu-toggle');
+ const nav=document.getElementById('primary-nav');
+ if(!btn||!nav)return;
+ function openMenu(show){
+  btn.setAttribute('aria-expanded',String(show));
+  btn.setAttribute('aria-label',show?'メニューを閉じる':'メニューを開く');
+  nav.setAttribute('data-open',String(show));
+ }
+ btn.addEventListener('click',()=>openMenu(btn.getAttribute('aria-expanded')!=='true'));
+ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>openMenu(false)));
+})();
+</script></body></html>

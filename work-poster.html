@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+
+<html lang="ja"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>ハロウィン喫茶イベント ポスター | いがらしももか · MoMorie Kissa</title><style>
+:root{--ink:#3f507b;--blue:#6985b2;--pink:#af83a8;--rose:#e8cfdf;--line:#d8bfd0;--paper:#fffaf5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5eff2;color:var(--ink);font-family:'Noto Serif CJK JP','Yu Mincho','Hiragino Mincho ProN',serif}
+.site{width:min(1200px,100%);margin:0 auto;background:linear-gradient(125deg,#fffaf6 0%,#fef9fb 43%,#f7f1f9 100%);box-shadow:0 0 45px #7084a522;overflow:hidden;min-height:100vh}
+.top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:18px 49px 18px;background:#fffafaec;border-bottom:2px solid #e5d6e0}
+.brand{font-weight:800;letter-spacing:.10em;font-size:18px;white-space:nowrap}.brand small{display:block;font:italic 12px Georgia,serif;letter-spacing:.15em;color:#94799b;margin-top:4px}
+.teacup{font-size:23px;margin-right:6px}.nav{display:flex;flex-wrap:wrap;gap:26px;font:bold 13px Georgia,serif;letter-spacing:.05em}.nav a{text-decoration:none;color:#4e567c;padding:8px 0}.nav a.current{border-bottom:2px solid #a789bb}.nav a:hover{color:#a37ea5}
+.scallop{height:20px;background:radial-gradient(ellipse 50% 100% at 50% 0%,#d2d2eb 98%,transparent 100%) 0 0/50px 19px repeat-x, repeating-linear-gradient(90deg,#ead1dd 0 25px,#c4d2ea 25px 50px)}
+.hero{position:relative;min-height:205px;padding:36px 38px 30px;text-align:center;background:radial-gradient(circle at 8% 72%,#dfe8f7 0,transparent 35%),radial-gradient(circle at 93% 45%,#f3dce9 0,transparent 32%)}
+.hero h1{font:italic normal 42px Georgia,serif;color:#4b5b90;margin:3px 0 10px;letter-spacing:.03em}.hero p{font-size:14px;letter-spacing:.08em;color:#7c6b90;margin:0}.hero .kicker{font:italic 13px Georgia,serif;color:#9c7a9f;letter-spacing:.23em}.float-deco{position:absolute;color:#849bc5;font-size:34px;opacity:.65;pointer-events:none}.float-deco.left{left:9%;top:50px}.float-deco.right{right:10%;bottom:28px;transform:rotate(-20deg)}
+.content{padding:8px 61px 58px}.heading{text-align:center;margin:10px 0 27px}.heading h2{font:italic 39px Georgia,serif;margin:0;color:#536196}.heading p{color:#937c9b;font-size:13px;letter-spacing:.08em;margin:8px 0}.rule{display:flex;align-items:center;justify-content:center;gap:14px;color:#b28bab;margin:12px auto}.rule:before,.rule:after{content:'';display:block;width:90px;height:1px;background:#dbc4d4}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 27px}
+.work{background:#fffcf9;border:1px solid #d8c4d4;box-shadow:0 5px 16px #8f729217;position:relative;padding:12px 12px 17px;border-radius:8px;min-width:0;transition:transform .2s ease,box-shadow .2s ease}
+.work:before,.work:after{position:absolute;color:#c0a1b9;font-size:16px;z-index:2}.work:before{content:'✧';top:0;left:1px}.work:after{content:'✧';right:1px;bottom:2px}
+.work:hover{transform:translateY(-3px);box-shadow:0 11px 24px #8f729229}.art{position:relative;aspect-ratio:4 / 3;background:linear-gradient(125deg,#edf0fb,#f6e9f3);border:1px solid #e7d9e4;overflow:hidden;border-radius:5px}
+.art img{display:block;width:100%;height:100%;object-fit:cover}.art.business img{object-fit:contain;background:#f2ecf4}.art.photo img{object-position:center 41%}
+.art .corner{position:absolute;bottom:10px;left:11px;padding:5px 11px;background:#fff8f5ed;color:#8176a3;border:1px solid #e6cddd;border-radius:40px;font:italic 11px Georgia,serif;box-shadow:0 2px 9px #a88cb12a}
+.foot{padding:13px 5px 0}.category{display:block;font:bold 10px Georgia,serif;letter-spacing:.16em;color:#ae87ac;margin:0 0 7px}.work-title{font-family:'Noto Serif CJK JP','Yu Mincho',serif;font-weight:700;line-height:1.6;font-size:18px;margin:0;color:#485a89}
+.more{display:flex;align-items:center;gap:11px;justify-content:center;margin-top:35px;font-family:Georgia,serif;color:#58719e;font-size:14px}.more:before,.more:after{content:'✦';color:#a58ab7;font-size:12px}
+.next{padding:19px 28px 28px;margin:10px 61px 60px;background:#fff9ef;border:1px solid #d7bbcc;border-radius:11px;text-align:center;box-shadow:inset 0 0 0 6px #fffcf6}
+.next h2{font:italic 30px Georgia,serif;margin:7px 0 6px;color:#516595}.next p{font-size:14px;color:#77718c;margin:0}
+.town{height:75px;background:linear-gradient(0deg,#cbd3ed96 0 22px,transparent 22px),repeating-linear-gradient(90deg,#dce1f4ab 0 32px,#f6e2e9aa 32px 65px);position:relative;border-top:1px solid #e5d8e2;overflow:hidden;text-align:center;color:#667fae;font:italic 14px Georgia,serif;padding-top:15px}.town:before{content:'♧  ♡   ♧      ✦         ♧   ✦      ♧';position:absolute;left:0;right:0;bottom:8px;color:#778bb9;opacity:.55;font-size:25px;letter-spacing:12px}
+.bottom{background:#53648f;color:#fff;padding:24px 30px;text-align:center;display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;gap:15px;font-size:12px}.bottom a{color:#f9f4ff;text-decoration:none}.bottom small{color:#eee1f0}
+@media (max-width:750px){.top{padding:16px 17px;flex-direction:column;align-items:flex-start;gap:10px}.brand{font-size:16px}.nav{gap:13px;font-size:11px}.hero{min-height:175px;padding:33px 18px}.hero h1{font-size:33px}.hero p{font-size:12px}.float-deco{font-size:21px}.float-deco.left{left:3%;top:45px}.float-deco.right{right:4%;bottom:25px}.content{padding:3px 17px 36px}.heading h2{font-size:34px}.gallery{gap:13px 10px}.work{padding:7px 7px 13px}.foot{padding:10px 2px 0}.work-title{font-size:13px}.category{font-size:9px;letter-spacing:.045em}.art .corner{font-size:8px;left:5px;bottom:5px;padding:3px 5px}.next{margin:10px 18px 32px}.town{height:60px}.bottom{padding:20px 10px;font-size:11px;gap:8px}}
+
+/* Delicate cafe-paper detailing: inspired by the user's original MoMorie Kissa reference */
+.site{background:radial-gradient(circle at 8% 30%,#fff4f6 0%,transparent 22%),linear-gradient(125deg,#fffaf6 0%,#fef9fb 44%,#f7f1f9 100%)}
+.hero{overflow:hidden;border-bottom:1px solid #eadbe4;background:radial-gradient(circle at 8% 72%,#dfe8f7 0,transparent 36%),radial-gradient(circle at 93% 45%,#f3dce9 0,transparent 34%),repeating-linear-gradient(0deg,#fffaf7 0,#fffaf7 28px,#fdf5f7 29px)}
+.hero:before,.hero:after{content:'❧';position:absolute;top:24px;font-size:39px;line-height:1;color:#9d8cbe;opacity:.42}
+.hero:before{left:28px;transform:rotate(-30deg)}.hero:after{right:28px;transform:rotate(140deg)}
+.hero .kicker{position:relative;display:inline-block;padding:7px 24px;border:1px solid #bfa8c6;background:#fffdf9cf;border-radius:30px;box-shadow:0 3px 0 #e5d7e8;letter-spacing:.10em}
+.heading h2{letter-spacing:.03em}
+.gallery::before{content:'';position:absolute;pointer-events:none;inset:-15px -18px;border:1px solid #e9dce7;border-radius:16px}
+.gallery{position:relative}
+.work{box-shadow:0 5px 16px #8f729217,inset 0 0 0 5px #fff8f9}
+.work:hover{transform:translateY(-3px);box-shadow:0 11px 24px #8f729229}
+.content{position:relative}
+.content:before,.content:after{position:absolute;pointer-events:none;color:#8396bf;opacity:.48;font-size:27px;top:225px}
+.content:before{content:'❀';left:22px}.content:after{content:'✿';right:22px}
+.next{position:relative;margin-top:22px;border:1px solid #d7bbcc;box-shadow:inset 0 0 0 6px #fffcf6,0 5px 10px #998ba319}
+.next:before,.next:after{position:absolute;color:#a995c2;top:50%;font-size:26px;transform:translateY(-50%)}
+.next:before{content:'❧';left:20px}.next:after{content:'❧';right:20px;transform:translateY(-50%) scaleX(-1)}
+.town{height:auto;padding:0;position:relative;background:linear-gradient(#fff9f7,#eae7f6);border-top:1px solid #e7dbe5}
+.town:before{content:none}
+.town .town-label{position:relative;z-index:2;margin:15px auto -19px;border:1px solid #cab0cf;border-radius:26px;max-width:290px;background:#fff9f6;box-shadow:0 3px 0 #dfd5e6;color:#536893;font:italic 17px Georgia,serif;padding:8px 18px;text-align:center}
+.town svg{display:block;width:100%;height:148px;fill:none}
+.town .skyline{fill:#b2bddf;stroke:#7f91c1;stroke-width:1.5}
+.town .light{fill:#f8e9dd;stroke:#8492b8;stroke-width:1.5}
+.town .ink{stroke:#8292bd;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.town .star{fill:#a5a9d2}
+.bottom{border-top:2px solid #7f8db7;background:#52648e}
+.bottom a{border-bottom:1px solid #ffffff77}
+@media(max-width:750px){.hero:before,.hero:after{font-size:25px;opacity:.32}.hero:before{left:7px}.hero:after{right:7px}.content:before,.content:after{display:none}.gallery:before{inset:-9px -7px}.town .town-label{font-size:14px;margin:10px auto -14px;max-width:245px}.town svg{height:108px}.next:before,.next:after{display:none}}
+
+/* 2026-12-25: HOME work-in-progress: antique Kissa Service Menu + About letter + Contact */
+.section-kicker{font:italic 12px Georgia,serif;color:#ae829e;letter-spacing:.20em;text-align:center;margin:0 0 6px}
+.service-section{position:relative;padding:48px 62px 66px;background:radial-gradient(circle at 4% 20%,#e8edf6 0,transparent 28%),radial-gradient(circle at 96% 85%,#f8e9ef 0,transparent 32%),linear-gradient(#fff9f9,#faf5f9)}
+.service-section:before,.service-section:after{position:absolute;content:'✿';font-size:32px;color:#a7a1c6;opacity:.5;top:145px;pointer-events:none}
+.service-section:before{left:25px}.service-section:after{right:25px}
+.service-paper{position:relative;max-width:890px;margin:auto;padding:28px 58px 34px;background:linear-gradient(125deg,#fffbef 0%,#fffdf7 50%,#fff8f2 100%);border:1px solid #d9bacb;border-radius:13px;box-shadow:0 10px 28px #7d73911d,inset 0 0 0 7px #fffdf7,inset 0 0 0 8px #ebdbe2}
+.service-paper:before,.service-paper:after{position:absolute;top:12px;color:#b5a2c3;font:26px Georgia,serif;content:'❧'}
+.service-paper:before{left:14px;transform:rotate(-25deg)}.service-paper:after{right:14px;transform:rotate(150deg)}
+.service-head{text-align:center;padding:0 0 22px;border-bottom:1px solid #e4d1d9}
+.service-head h2{font:italic 43px Georgia,serif;letter-spacing:.03em;color:#526594;margin:0 0 5px}
+.service-head p{font-size:14px;line-height:2;color:#88758b;margin:0}
+.service-ribbon{font:italic 12px Georgia,serif;letter-spacing:.16em;color:#a487a6;padding:6px 18px;background:#f1e4ef;border:1px solid #ddc4d5;border-radius:50px;display:inline-block;margin:0 auto 10px}
+.service-rows{padding:13px 15px 9px}
+.service-row{display:grid;grid-template-columns:42px 55px minmax(0,1fr);align-items:center;gap:15px;padding:20px 0;border-bottom:1px dashed #e2cad6}
+.service-row:last-child{border-bottom:none}
+.service-num{font:italic 19px Georgia,serif;color:#a794b0;white-space:nowrap}
+.service-icon{width:52px;height:52px;border:1px solid #dfc9da;border-radius:9px;display:flex;justify-content:center;align-items:center;background:linear-gradient(145deg,#f8edf3,#e9e6f4);font-size:27px;color:#6a80b1;box-shadow:0 2px 0 #f5e5eb}
+.service-row h3{font:bold 20px Georgia,serif;letter-spacing:.04em;color:#4c5f8a;margin:0 0 7px}
+.service-row p{font-size:13px;line-height:1.8;color:#857486;margin:0}
+.service-note{font-size:12px;color:#9d819b;text-align:center;margin:12px 0 0}
+.service-cta{display:flex;justify-content:center;margin-top:21px}
+.service-cta a,.letter-cta,.contact-cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;color:#fffaf8;background:linear-gradient(125deg,#7189b5,#526994);box-shadow:0 3px 0 #45597f;border-radius:30px;padding:12px 32px;font-size:14px;font-weight:700;letter-spacing:.025em;min-height:44px}
+.service-cta a:hover,.letter-cta:hover,.contact-cta:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.letter-section{padding:28px 67px 58px;background:linear-gradient(#faf5f9,#fff9f9)}
+.letter-paper{position:relative;max-width:890px;margin:auto;padding:38px 60px;background:repeating-linear-gradient(0deg,#fffcf8 0,#fffcf8 29px,#fff8f8 30px);border:1px solid #e2cbd5;border-radius:9px;box-shadow:0 8px 20px #9b7b9b15,inset 0 0 0 7px #fffcf9}
+.letter-paper:before{content:'✉';position:absolute;right:33px;top:22px;font-size:38px;color:#be9ab4;opacity:.6}
+.letter-paper h2{font:italic 37px Georgia,serif;color:#526594;margin:0 0 4px}
+.letter-paper h3{font-size:20px;line-height:1.7;color:#4e638e;margin:16px 0 18px}
+.letter-paper p{font-size:14px;line-height:2.2;color:#63708a;max-width:640px;margin:0 0 13px}
+.letter-sign{font:italic 17px Georgia,serif;color:#aa86a4;text-align:right;margin:10px 0 23px}
+.letter-cta{background:#fff5f8;color:#526994;border:1px solid #d9bdcc;box-shadow:0 3px 0 #efe0e7;padding:10px 25px}
+.contact-section{padding:4px 67px 62px;background:#fff9f9}
+.contact-paper{max-width:890px;text-align:center;margin:auto;padding:33px 48px 35px;border:1px solid #dfcbd5;border-radius:12px;background:radial-gradient(circle at 2% 100%,#eeeaf7,transparent 40%),linear-gradient(#fffdf7,#fdf7f7);box-shadow:inset 0 0 0 7px #fffdfb,0 7px 20px #8f789519}
+.contact-illustration{font-size:42px;color:#98a2c9;letter-spacing:.20em;margin:0 0 5px}
+.contact-paper h2{font:italic 36px Georgia,serif;color:#526594;margin:0 0 12px}
+.contact-paper h3{font-size:18px;color:#4d6089;line-height:1.8;margin:0 0 10px}
+.contact-paper p{font-size:14px;line-height:1.95;color:#82768a;margin:0 auto 15px;max-width:600px}
+.contact-paper .reply{font-size:12px;color:#9c859d;margin:17px 0 0}
+.contact-cta{margin-top:6px}
+.service-anchor-summary{margin:0;padding:0;font-size:0;height:0;overflow:hidden}
+@media (max-width:750px){
+ .service-section{padding:32px 17px 36px}
+ .service-section:before,.service-section:after{display:none}
+ .service-paper{padding:24px 18px 27px;box-shadow:0 7px 18px #7d739113,inset 0 0 0 5px #fffdf7,inset 0 0 0 6px #ebdbe2}
+ .service-paper:before,.service-paper:after{font-size:21px}
+ .service-head h2{font-size:35px}.service-head p{font-size:12px}
+ .service-rows{padding:9px 5px 0}
+ .service-row{grid-template-columns:25px 42px minmax(0,1fr);gap:9px;padding:17px 0}
+ .service-num{font-size:14px}.service-icon{width:40px;height:40px;font-size:22px}
+ .service-row h3{font-size:16px;margin-bottom:3px}.service-row p{font-size:11px;line-height:1.7}
+ .service-cta a{font-size:12px;padding:12px 17px}
+ .letter-section,.contact-section{padding:12px 17px 36px}
+ .letter-paper{padding:28px 22px}.letter-paper:before{right:16px;top:15px;font-size:24px}
+ .letter-paper h2{font-size:31px}.letter-paper h3{font-size:16px}.letter-paper p{font-size:12px;line-height:2}
+ .contact-paper{padding:27px 20px}.contact-illustration{font-size:31px}.contact-paper h2{font-size:32px}.contact-paper h3{font-size:16px}.contact-paper p{font-size:12px}
+}
+
+/* --- Original MoMorie HOME first view — 2026-12-25 --- */
+.hero.landing-hero{position:relative;padding:20px 36px 36px;min-height:auto;overflow:hidden;background:linear-gradient(180deg,#fffbf6,#fff7fa 72%,#f5eef8);border-bottom:1px solid #ead8e2}
+.hero.landing-hero:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#af94be20 1px,transparent 1px);background-size:18px 18px;opacity:.55}
+.landing-hero .welcome-ribbon{position:relative;display:table;margin:0 auto 0;padding:9px 27px;color:#92789f;border:1px solid #dcc3d8;border-radius:50px;background:#f8edf3;letter-spacing:.18em;font:italic 11px Georgia,serif;box-shadow:0 2px 0 #f0e0ea}
+.artwork-frame{position:relative;max-width:960px;margin:0 auto -10px;min-height:0;background:radial-gradient(circle at center,#fffefa 0%,#fff7fb 65%,#f9eef8 100%);border-bottom:1px solid #ead9e5}
+.still-life-art{display:block;width:min(100%,830px);height:auto;margin:0 auto;filter:saturate(.93)}
+.frame-ornament{position:absolute;color:#bea4c1;opacity:.75;font:34px Georgia,serif;top:24%;pointer-events:none}.frame-ornament-left{left:7%}.frame-ornament-right{right:7%;transform:rotate(180deg)}
+.landing-copy{position:relative;margin:0 auto;max-width:760px;padding:15px 24px 0;text-align:center}
+.landing-copy .landing-en{font:italic 13px Georgia,serif;color:#9f7fa4;letter-spacing:.11em;margin:3px 0 12px}
+.landing-copy h1{font:bold 34px 'Noto Serif CJK JP','Yu Mincho',serif;letter-spacing:.16em;color:#4d608c;margin:0 auto 14px;line-height:1.55}
+.landing-copy .landing-intro{max-width:700px;font:14px 'Noto Serif CJK JP','Yu Mincho',serif;line-height:2;color:#687698;margin:0 auto 19px;letter-spacing:.04em}
+.landing-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.landing-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:12px 28px;text-decoration:none;border-radius:50px;font-size:13px;font-weight:bold;transition:transform .2s ease,filter .2s ease}
+.landing-button.primary{background:linear-gradient(135deg,#6e86b2,#536b98);border:1px solid #536b98;color:white;box-shadow:0 4px 0 #425980}
+.landing-button.secondary{background:#fffaf8;border:1px solid #cba8bf;color:#866688;box-shadow:0 4px 0 #eddce6}
+.landing-button:hover{transform:translateY(-2px);filter:brightness(1.03)}
+.landing-dots{position:relative;text-align:center;color:#bea3bd;letter-spacing:.25em;font-size:12px;margin:28px 0 0}
+@media(max-width:750px){.hero.landing-hero{padding:21px 10px 29px}.landing-hero .welcome-ribbon{font-size:10px;padding:8px 16px}.still-life-art{width:100%;max-width:550px}.artwork-frame{margin:0 auto -12px}.frame-ornament{display:none}.landing-copy{padding:10px 14px 0}.landing-copy .landing-en{font-size:10px;line-height:1.7;margin:4px 0 10px}.landing-copy h1{font-size:23px;letter-spacing:.08em;margin-bottom:10px}.landing-copy .landing-intro{font-size:12px;line-height:1.9;margin-bottom:18px}.landing-actions{gap:10px}.landing-button{padding:11px 14px;font-size:11px;flex:1;min-width:135px;max-width:220px}.landing-dots{margin-top:25px}}
+@media(max-width:380px){.landing-actions{flex-direction:column;align-items:center}.landing-button{width:100%;min-width:0;max-width:280px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.landing-button,.work{transition:none}}
+
+/* Accessible collapsible mobile navigation */
+.menu-toggle{display:none;border:1px solid #d9bfd4;background:#fff8fc;color:#52638d;border-radius:24px;padding:9px 14px;font:700 12px Georgia,serif;letter-spacing:.06em;min-height:42px;cursor:pointer}
+.menu-toggle span{font-size:15px;margin-right:5px}
+@media (max-width:750px){
+ .top{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px}
+ .top .brand{font-size:14px;white-space:normal;max-width:250px;line-height:1.5}
+ .top .brand small{font-size:10px;line-height:1.5}
+ .teacup{font-size:17px}
+ .menu-toggle{display:inline-flex;align-items:center;gap:3px}
+ .top .nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding:5px 0 6px;border-top:1px solid #eadce6;margin-top:5px}
+ .top .nav[data-open="true"]{display:flex}
+ .top .nav a{display:block;min-height:43px;padding:13px 8px;font-size:12px;border-bottom:1px solid #f1e7ef}
+ .top .nav a.current{border-bottom:1px solid #d4b7cb;color:#7c6eaa;background:#f8edf5}
+}
+
+
+/* WORKS pages: shared MoMorie Kissa language, not a new visual identity. */
+.works-hero{padding:50px 26px 39px;text-align:center;position:relative;background:radial-gradient(ellipse at 20% 50%,#e8eaf7a6,transparent 52%),radial-gradient(ellipse at 90% 10%,#ffe7efbf,transparent 42%),#fff9f8;border-bottom:1px solid #ead8e1}
+.works-hero:before{content:'✿';color:#7d96bd;position:absolute;top:38px;left:12%;font-size:32px;opacity:.65}
+.works-hero:after{content:'❧';color:#ab8fb0;position:absolute;bottom:31px;right:12%;font-size:37px;opacity:.53}
+.works-hero .overline{color:#9a7797;letter-spacing:.2em;font:italic 12px Georgia,serif}
+.works-hero h1{font:italic normal 44px Georgia,serif;color:#566c9e;margin:12px 0}
+.works-hero p{font-size:14px;line-height:2.1;color:#627394;margin:6px 0}
+.works-main{padding:44px 62px 80px;position:relative;background:repeating-linear-gradient(0deg,#fffaf9 0,#fffaf9 28px,#fff8fb 29px)}
+.filter-label{font:italic 15px Georgia,serif;color:#8a799e;text-align:center;margin-bottom:15px}
+.works-filters{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;max-width:900px;margin:0 auto 26px}
+.filter-button{border:1px solid #d9bdcf;border-radius:23px;padding:11px 16px;color:#65749e;background:#fffaf8;cursor:pointer;font:bold 12px Georgia,'Yu Mincho',serif;transition:background .2s}
+.filter-button[aria-pressed="true"]{color:#fff;background:#657da9;border-color:#657da9;box-shadow:0 3px 0 #435a81}
+.filter-button:focus-visible,.works-card:focus-visible,.details-nav a:focus-visible{outline:3px solid #9b80bb;outline-offset:3px}
+.works-count{text-align:center;margin-bottom:26px;color:#95829d;font:13px Georgia,'Yu Mincho',serif}
+.works-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:27px;margin:0 auto 30px;max-width:1076px}
+.works-card{display:block;text-decoration:none;color:inherit;background:#fffdf9;border:1px solid #d9c7d6;box-shadow:inset 0 0 0 5px #fff7f9,0 6px 15px #63749a12;padding:12px 12px 16px;border-radius:9px;position:relative;min-width:0}
+.works-card:before,.works-card:after{content:'✧';color:#bba0c2;position:absolute;font-size:17px;pointer-events:none}.works-card:before{top:-1px;left:3px}.works-card:after{bottom:-2px;right:3px}
+.works-card .image-frame{aspect-ratio:4 / 3;border:1px solid #e6d7e5;background:linear-gradient(130deg,#f9eef4,#e9eafa);overflow:hidden;border-radius:5px;display:flex;justify-content:center;align-items:center}
+.works-card img{display:block;width:100%;height:100%;object-fit:cover}
+.works-card img.contain{object-fit:contain;padding:7px}
+.works-card img.photo{object-position:center 39%}
+.works-card .meta{padding:14px 5px 0}
+.works-card .cat{font:bold 10px Georgia,serif;letter-spacing:.15em;color:#a682a5;display:block;margin:0 0 7px}
+.works-card h2{color:#4a628e;font-size:17px;line-height:1.65;margin:0;font-family:'Noto Serif CJK JP','Yu Mincho',serif}
+.works-card:hover{box-shadow:inset 0 0 0 5px #fff7f9,0 10px 25px #63749a25;transform:translateY(-2px)}
+.empty{display:none;text-align:center;background:#fffdf9;border:1px dashed #dcc8d9;color:#82789a;border-radius:10px;max-width:700px;margin:auto;padding:35px;line-height:2}
+.more-btn{margin:17px auto 10px;min-width:190px;display:none;align-items:center;justify-content:center;min-height:46px;border:1px solid #a789af;border-radius:24px;background:#f9eaf2;color:#6b638e;font:bold 13px 'Yu Mincho',serif;cursor:pointer}
+.more-btn:focus-visible{outline:3px solid #849ad0;outline-offset:3px}
+.back-home{text-align:center;margin:38px auto 0}.back-home a{text-decoration:none;font-size:13px;color:#516894;border-bottom:1px solid #b7b3d0;padding-bottom:5px}
+/* details */
+.details-main{padding:37px 62px 79px;background:linear-gradient(170deg,#fffaf7,#fdf8fa)}
+.breadcrumb{font:12px Georgia,'Yu Mincho',serif;color:#947f9e;margin:0 0 29px}.breadcrumb a{color:#6a7ea7;text-decoration:none}
+.detail-sheet{max-width:1020px;margin:0 auto;padding:32px 36px 45px;background:#fffdf9;border:1px solid #dec8d6;border-radius:12px;box-shadow:inset 0 0 0 6px #fff5f8,0 10px 30px #65739e17;position:relative}
+.detail-sheet:before,.detail-sheet:after{content:'❧';position:absolute;font-size:30px;color:#b5a1be}.detail-sheet:before{top:8px;left:17px}.detail-sheet:after{bottom:8px;right:17px;transform:rotate(180deg)}
+.detail-category{text-align:center;font:italic 12px Georgia,serif;letter-spacing:.16em;color:#a285a3}
+.detail-sheet h1{text-align:center;color:#4e618d;font-size:29px;line-height:1.6;margin:12px 0 23px}
+.detail-hero{display:block;max-width:850px;max-height:590px;width:100%;height:auto;object-fit:contain;border-radius:5px;border:1px solid #e4d4e1;margin:0 auto 22px;background:#f3eef6}
+.detail-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:19px 22px;background:#faf1f6;border:1px solid #e9d8e4;border-radius:9px;margin:22px 0 34px}
+.detail-meta div{min-width:0}.detail-meta dt{font:italic 12px Georgia,serif;color:#9f7a9d;margin-bottom:7px}.detail-meta dd{margin:0;font-size:13px;line-height:1.8;color:#52678c}
+.detail-copy{max-width:790px;margin:0 auto}.detail-copy h2{font:italic 25px Georgia,serif;color:#566a99;margin:32px 0 9px}.detail-copy p{color:#5e6b84;font-size:14px;line-height:2.05;margin:0 0 15px}
+.detail-album{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 30px}.detail-album img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:4px solid #fff;box-shadow:0 0 0 1px #d7c9de}
+.detail-note{padding:14px 18px;margin:25px auto 0;background:#faf3f7;color:#88708e;border-left:3px solid #c6a5bb;font-size:12px;line-height:1.8;max-width:790px}
+.details-nav{border-top:1px solid #e3d3df;margin-top:36px;padding:25px 0 0;display:flex;justify-content:space-between;gap:20px}.details-nav a{color:#5c739c;text-decoration:none;font-size:13px;line-height:1.7;max-width:48%;padding:6px}.details-nav span{display:block;font:italic 10px Georgia,serif;color:#ad8dab;margin-bottom:5px}.return-row{text-align:center;margin:22px 0 0}.return-link{display:inline-flex;justify-content:center;align-items:center;min-height:45px;background:#eef0f8;border:1px solid #c6cbe0;border-radius:28px;padding:11px 26px;text-decoration:none;color:#596f9c;font-size:13px;font-weight:bold}
+/* footer: add rules */
+.footer-legal{text-align:center;background:#52648e;padding:0 18px 16px;font-size:11px;color:#eeebf7}.footer-legal a{color:#f9f4ff;text-decoration:none;border-bottom:1px solid #ffffff78;margin:0 11px}
+@media(max-width:750px){.works-hero{padding:35px 16px 30px}.works-hero h1{font-size:35px}.works-hero p{font-size:12px}.works-main{padding:27px 15px 48px}.works-filters{gap:8px;margin-bottom:20px}.filter-button{padding:10px 12px;font-size:11px}.works-gallery{gap:13px 10px}.works-card{padding:7px 7px 11px}.works-card h2{font-size:12px;line-height:1.55}.works-card .cat{font-size:8.5px;letter-spacing:0}.works-card .meta{padding:9px 3px 0}.details-main{padding:23px 12px 47px}.detail-sheet{padding:25px 14px 36px}.detail-sheet h1{font-size:23px}.detail-sheet:before,.detail-sheet:after{font-size:20px}.detail-meta{padding:13px;grid-template-columns:1fr;gap:8px}.detail-copy h2{font-size:22px}.detail-copy p{font-size:13px}.detail-album{gap:5px}.detail-album img{border-width:2px}.details-nav a{font-size:11px}}
+@media(max-width:380px){.works-main{padding-left:10px;padding-right:10px}.works-gallery{gap:9px}.filter-button{font-size:10px}}
+
+/* Final polish: working shared footer & accessible keyboard navigation */
+.skip-link{position:absolute;left:10px;top:-80px;z-index:100;background:#fff;color:#425985;padding:10px 16px;border:2px solid #738ac0;border-radius:6px}
+.skip-link:focus{top:8px}
+footer.bottom .footer-legal{flex:0 0 100%;width:100%;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 20px;border-top:1px solid #ffffff61;padding:15px 8px 3px;color:#f1e9f7;font-size:11px;line-height:1.75}
+footer.bottom .footer-legal a{color:#f9f4ff;text-decoration:underline;text-decoration-color:#ffffff75;text-underline-offset:3px}
+.more{width:max-content;max-width:100%;margin:35px auto 0;text-decoration:none;min-height:44px;padding:8px 15px;border-radius:30px}
+.more:hover{background:#f3eaf1}
+a:focus-visible,button:focus-visible{outline:3px solid #8ba1cf;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.work{transition:none}}
+
+/* The original user-approved MoMorie layout; entire illustrated bust is kept visible. */
+@media (min-width:751px){
+.reference-paper{grid-template-columns:14% 39% 47%;min-height:436px}
+.reference-portrait{align-self:center;height:auto;max-height:none;display:flex;align-items:center;justify-content:center;overflow:visible}
+.reference-portrait img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center center;filter:saturate(.93);-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 96%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 96%,transparent 100%)}
+}
+@media(max-width:750px){
+.reference-portrait{width:min(100%,420px);height:auto;max-height:none;overflow:visible;align-self:center;margin-top:10px}
+.reference-portrait img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 96%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 96%,transparent 100%)}
+}
+/* Reuse the original illustrated carnival streetscape without baking links into the actual navigation. */
+.town.reference-town{position:relative;box-sizing:border-box;height:171px;min-height:171px;padding:0!important;overflow:hidden;border-top:1px solid #e8d6e8;border-bottom:0;background:#fbf2f7 url('assets/reference_footer_streetscape.webp') center center / 100% 100% no-repeat}
+.town.reference-town:before,.town.reference-town:after{content:none!important}
+.reference-town .town-nav{position:absolute;z-index:3;left:50%;bottom:11px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 30px);min-height:42px;padding:5px 23px;background:#fffbf6;border:1px solid #bea5b7;box-shadow:0 2px 0 #d6bed4,0 0 0 3px #fffcf890;border-radius:100px;display:flex;align-items:center;justify-content:center;gap:clamp(8px,1.65vw,24px);white-space:nowrap}
+.reference-town .town-nav a{font:600 clamp(11px,1.2vw,14px) Georgia,'Yu Mincho',serif;text-decoration:none;color:#334779;padding:8px 0;min-height:32px;display:flex;align-items:center}
+.reference-town .town-nav span{color:#a484a9;font-size:10px}
+.reference-town .town-nav a:hover,.reference-town .town-nav a:focus-visible{color:#a26a97;text-decoration:underline;text-underline-offset:4px}
+.bottom.reference-bottom{background:#334978;color:#fdf7fc;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;min-height:79px;padding:17px 42px 12px;border:0;text-align:left}
+.reference-bottom .footer-brand{display:flex;align-items:center;gap:10px;font-size:21px;line-height:1.1}
+.reference-bottom .footer-brand div{display:flex;flex-direction:column;gap:4px}
+.reference-bottom .footer-brand strong{font-size:15px;letter-spacing:.045em;color:#fffaf7}
+.reference-bottom .footer-brand small{display:block;font:10px Georgia,serif;color:#eee7fb;letter-spacing:.04em}
+.reference-bottom a{color:#fff8f9;text-decoration:none}
+.reference-bottom .footer-social{display:flex;justify-content:flex-end;align-items:center;gap:16px;white-space:nowrap;font:12px Georgia,serif}
+.reference-bottom .footer-social a{padding:7px 0;min-height:32px;display:inline-flex;align-items:center}
+.reference-bottom .footer-legal{box-sizing:border-box;flex:0 0 100%;width:100%;justify-content:center;display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin-top:4px;padding:11px 0 1px;border-top:1px solid #ffffff3a;font-size:11px;color:#f8f2fa}
+.reference-bottom .footer-legal a{color:#fdf9ff;text-decoration:underline;text-decoration-color:#ffffff66;text-underline-offset:3px}
+.reference-bottom a:hover,.reference-bottom a:focus-visible{color:#f4cfe9}
+@media(max-width:750px){
+.town.reference-town{height:168px;min-height:168px;background-size:auto 168px;background-position:center center}
+.reference-town .town-nav{max-width:calc(100% - 22px);min-height:39px;bottom:8px;padding:5px 10px;gap:clamp(5px,1.6vw,10px)}
+.reference-town .town-nav a{font-size:10px;padding:7px 0;min-height:30px}
+.reference-town .town-nav span{font-size:8px}
+.bottom.reference-bottom{padding:18px 15px 14px;justify-content:center;text-align:center;gap:8px 14px}
+.reference-bottom .footer-brand{justify-content:center;flex-basis:100%}
+.reference-bottom .footer-social{justify-content:center;width:100%}
+.reference-bottom .footer-legal{gap:6px 13px;font-size:10px}
+}
+@media(max-width:375px){.reference-town .town-nav{gap:5px;padding-inline:8px}.reference-town .town-nav a{font-size:9px}.reference-town .town-nav span{font-size:7px}}
+</style><meta content="noindex,nofollow" name="robots"/><script>
+/* 保存領域を無効化している環境でも作品リンクを利用できるようにする */
+window.momorieState = {
+  getItem(key) { try { return window.sessionStorage.getItem(key); } catch (_) { return null; } },
+  setItem(key, value) { try { window.sessionStorage.setItem(key, value); } catch (_) {} },
+  removeItem(key) { try { window.sessionStorage.removeItem(key); } catch (_) {} }
+};
+</script><style id="momorie-top-footer-revision">
+/* 2026-12-28 TOP + FOOTER refresh: preserve user's artwork and existing layout */
+:root { --momorie-ink:#344a80; --momorie-blush:#b683a4; --momorie-paper:#fffaf6; }
+.site .top, .site .topbar {
+ background: linear-gradient(110deg,#fffaf5 0%,#fffafc 52%,#f8eff7 100%)!important;
+ box-shadow: inset 0 3px 0 #f3e8ec,inset 0 -3px 0 #faf2f7,0 3px 10px #4a567811;
+ border-bottom: 1px solid #d4c4df!important;
+ position:relative;z-index:20;
+}
+.site .top:before,.site .topbar:before{
+ content:"";position:absolute;pointer-events:none;inset:6px;border:1px solid #dcd1df8c;
+ border-radius:6px;z-index:-1;
+}
+.site .brand,.site .brand .name{color:#354a80!important;text-shadow:0 1px #fff;}
+.site .nav a,.site .about-nav a{letter-spacing:.08em}
+.site .nav a.current,.site .about-nav a.sel {color:#354a80!important;text-decoration:none;position:relative}
+.site .nav a.current:after,.site .about-nav a.sel:after {content:"✦";color:#b289b0;position:absolute;bottom:-3px;left:50%;transform:translateX(-50%);font-size:9px}
+/* Hero is left-hand announcement + customer's original art, never redrawn */
+.reference-landing{padding:0!important;border-bottom:0!important}
+.reference-paper{
+ position:relative;min-height:560px!important;
+ background:
+   radial-gradient(ellipse at 19% 85%,#f7dce8a8,transparent 37%),
+   radial-gradient(ellipse at 80% 30%,#e7e4fbd9,transparent 58%),
+   repeating-linear-gradient(0deg,transparent 0px,transparent 28px,#d6c9dd19 29px,#d6c9dd19 30px),
+   linear-gradient(105deg,#fffaf5 0%,#fff9f8 42%,#eee8f8 100%)!important;
+ box-shadow: inset 0 -6px #fff7f9, inset 0 6px #fffef9;
+}
+.reference-paper:before{background-image:radial-gradient(#b9a1bb 0.6px,transparent 1px)!important;background-size:11px 11px!important;opacity:.13!important}
+.reference-paper:after{content:"✧　 ✦　 ✧"!important;left:40%!important;top:24px!important;letter-spacing:1em;font-size:15px!important;opacity:.5!important}
+.reference-copy {padding-block:42px 44px!important;position:relative}
+.reference-ribbon{font-size:12px!important;letter-spacing:.14em!important;transform:rotate(-2deg);padding:9px 22px!important;border-radius:12px 65px 18px 65px!important}
+.reference-copy h1{font-size:clamp(32px,3.65vw,49px)!important;line-height:1.4;text-shadow:0 2px #fff}
+.reference-roman{font-size:clamp(21px,2.1vw,31px)!important;color:#b17a9f!important}
+.reference-tagline{font-size:18px!important;font-weight:700;color:#405888!important;letter-spacing:.11em}
+.reference-lead{font-size:14px!important;line-height:2!important}
+.reference-ctas{margin-top:25px}
+.reference-about-link{font-size:12px!important;text-decoration:none!important;border-bottom:1px dashed #b890b2;padding-bottom:3px}
+.reference-portrait{isolation:isolate;min-height:530px!important;margin:0!important}
+.reference-portrait:before{
+ right:9%!important;top:12%!important;width:47%!important;height:68%!important;
+ border:6px double #8196c4!important;
+ background:radial-gradient(circle at 70% 24%,#fff0bb 0 17px,transparent 18px),
+    linear-gradient(150deg,#adbfe3b8,#ebe8fb 65%,#f8e5edb5)!important;
+ box-shadow:0 0 0 10px #fef4fab3,0 3px 18px #6376ac25,inset 0 0 0 2px #fff!important;
+}
+.reference-portrait:after{content:"✧  ✦"!important;left:2%!important;top:16%!important;letter-spacing:.6em!important;opacity:.67!important}
+.reference-portrait img{
+ max-width:98%!important;max-height:516px!important;width:auto!important;height:auto!important;
+ object-fit:contain!important;filter:none!important;mix-blend-mode:normal!important;
+}
+.momo-glass{position:absolute;right:3%;bottom:10%;width:78px;height:144px;z-index:1;pointer-events:none;filter:drop-shadow(2px 3px 1px #6c699629)}
+.momo-glass .soda{position:absolute;left:5px;bottom:11px;width:62px;height:91px;border:3px solid #667fa9;border-radius:8px 8px 20px 20px;transform:perspective(100px) rotateX(-5deg);background:linear-gradient(110deg,#afdcf1 0%,#4b91c4 46%,#247bbb 60%,#98d4f5 100%);box-shadow:inset 5px 0 7px #d1f6ff9a,inset -5px -1px 5px #366db94d}
+.momo-glass .soda:after{content:"";position:absolute;top:13px;left:9px;width:10px;height:56px;border-left:2px solid #f7ffffaa;transform:rotate(8deg)}
+.momo-glass .cream{position:absolute;left:3px;top:17px;width:68px;height:50px;border-radius:50% 50% 28% 30%;background:radial-gradient(ellipse at 50% 18%,#fff,#fff2f6 55%,#ded6e7 100%);border-bottom:3px solid #dfc5d5}
+.momo-glass .cherry{position:absolute;left:40px;top:14px;width:17px;height:17px;border-radius:50%;background:#cb6b86;box-shadow:inset 3px 2px 0 #f6c6cd}
+.momo-glass .straw{position:absolute;left:54px;top:4px;width:4px;height:65px;background:#638bbe;transform:rotate(17deg);border-radius:4px}
+.momo-glass .foot{position:absolute;left:35px;bottom:0;width:5px;height:18px;background:#7089b1;box-shadow:0 3px 0 2px #9db1cc}
+.momo-glass:before{content:"✧";position:absolute;left:-15px;top:65px;color:#8b9fd4;font-size:24px}
+.entrance-stamp{position:absolute;z-index:3;right:8%;bottom:8px;font:italic 12px Georgia,serif;letter-spacing:.12em;color:#6d7fab;opacity:.75;pointer-events:none}
+.reference-fields{border-top:4px double #deccda!important;background:linear-gradient(#fcf4f9,#fff9fb)!important;padding-block:25px 29px!important}
+/* Shared nostalgic cityscape footer: sides from the approved reference, center is HTML text (not baked art). */
+.site .town.reference-town {
+ height:210px!important;min-height:210px!important;background:
+    repeating-linear-gradient(0deg,#c4cee228 0,#c4cee228 2px,transparent 2px,transparent 16px),
+    repeating-linear-gradient(90deg,#a7badb16 0,#a7badb16 2px,transparent 2px,transparent 16px),
+    linear-gradient(#fff4f8,#eaf0fb)!important;
+ overflow:hidden!important;border-top:6px double #f6e4ed!important;position:relative;
+}
+.reference-town .skyline-side{position:absolute;bottom:0;height:155px;width:38%;background-repeat:no-repeat;background-size:contain;opacity:.91;z-index:1;pointer-events:none}
+.reference-town .skyline-side.left{left:-2%;background-image:url('assets/skyline_left.webp');background-position:bottom left;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 57%,transparent 98%);mask-image:linear-gradient(90deg,#000 0%,#000 57%,transparent 98%)}
+.reference-town .skyline-side.right{right:-2%;background-image:url('assets/skyline_right.webp');background-position:bottom right;-webkit-mask-image:linear-gradient(270deg,#000 0%,#000 57%,transparent 98%);mask-image:linear-gradient(270deg,#000 0%,#000 57%,transparent 98%)}
+.reference-town .town-heading{position:absolute;z-index:3;left:50%;top:18px;transform:translateX(-50%);min-width:250px;text-align:center;padding:8px 28px 5px;background:#fffaf5ef;border:1px solid #caaec3;border-radius:42% 42% 22px 22px / 30% 30% 15px 15px;box-shadow:0 3px 0 #e9cfdd,0 0 0 4px #fff9f398}
+.town-heading .town-title{font:italic bold clamp(20px,2.2vw,30px) Georgia,serif;color:#455a91;letter-spacing:.045em}
+.town-heading .town-sub{display:block;margin-top:2px;font-size:11px;letter-spacing:.16em;font-weight:600;color:#856b95}
+.reference-town .town-nav{bottom:16px!important;min-height:42px!important;background:#fffcf6f7!important;box-shadow:0 1px 0 #c7a8c2,0 0 0 5px #ffffffb2!important;}
+.reference-town .town-nav a{font-size:13px!important}
+.site .bottom.reference-bottom{min-height:104px;box-sizing:border-box;padding:19px 45px!important;background:linear-gradient(110deg,#304577,#394f84 60%,#304577)!important;gap:12px 24px!important}
+.bottom.reference-bottom .footer-brand strong{font-size:17px!important}
+.bottom.reference-bottom .footer-brand small{font-size:11px!important}
+.bottom.reference-bottom .footer-social{gap:10px!important}
+.bottom.reference-bottom .footer-social a{border:1px solid #ffffff6b;border-radius:30px;padding:9px 15px!important;min-height:41px!important;font-size:12px}
+.bottom.reference-bottom .footer-legal{font-size:12px!important;gap:10px 23px!important;margin-top:7px!important;padding-top:13px!important}
+.site .bottom.reference-bottom a:focus-visible,.site .reference-town a:focus-visible{outline:3px solid #ffdda7;outline-offset:3px;border-radius:4px}
+@media(max-width:900px) and (min-width:751px){.reference-paper{grid-template-columns:13% 42% 45%}.reference-copy h1{font-size:32px!important}.reference-portrait img{max-height:440px!important}.momo-glass{transform:scale(.74);transform-origin:bottom right}}
+@media(max-width:750px){
+ .reference-paper{min-height:0!important}
+ .reference-copy{padding:27px 20px 13px!important}
+ .reference-copy h1{font-size:clamp(30px,9vw,39px)!important}
+ .reference-tagline{font-size:15px!important}
+ .reference-lead{font-size:12px!important}
+ .reference-portrait{min-height:0!important;padding:3px 0 24px!important;max-height:none!important}
+ .reference-portrait img{max-height:380px!important;width:min(88%,375px)!important;max-width:375px!important}
+ .reference-portrait:before{top:13%!important;right:16%!important;width:43%!important;height:68%!important}
+ .momo-glass{right:9%;bottom:14%;transform:scale(.68);transform-origin:bottom right}
+ .entrance-stamp{right:13%;bottom:4px;font-size:10px}
+ .reference-fields{padding:19px 18px!important}
+ .site .town.reference-town{height:203px!important;min-height:203px!important}
+ .reference-town .skyline-side{width:45%;height:119px;background-size:auto 111px}
+ .reference-town .skyline-side.left{left:-8%}
+ .reference-town .skyline-side.right{right:-8%}
+ .reference-town .town-heading{top:15px;min-width:210px;padding:7px 20px 3px}
+ .town-heading .town-title{font-size:22px}
+ .town-heading .town-sub{font-size:9px}
+ .reference-town .town-nav{bottom:11px!important;max-width:calc(100% - 26px)!important;min-height:43px!important;flex-wrap:wrap!important;gap:4px 11px!important;padding:6px 13px!important;white-space:normal!important}
+ .reference-town .town-nav a{font-size:10px!important;min-height:25px!important;padding:4px 0!important}
+ .reference-town .town-nav span{font-size:8px}
+ .site .bottom.reference-bottom{padding:18px 18px 15px!important;justify-content:center;text-align:center}
+ .bottom.reference-bottom .footer-brand{justify-content:center;flex-basis:100%}
+ .bottom.reference-bottom .footer-social{justify-content:center!important;flex-basis:100%}
+ .bottom.reference-bottom .footer-legal{gap:11px 15px!important;margin-top:0!important;padding-top:13px!important}
+}
+@media(max-width:360px){.reference-town .town-nav{gap:3px 7px!important}.reference-town .town-nav a{font-size:9px!important}.momo-glass{right:4%}}
+@media(prefers-reduced-motion:no-preference){.reference-field,.reference-btn,.footer-social a{transition:transform .2s ease,box-shadow .2s ease}.reference-btn:hover,.footer-social a:hover{transform:translateY(-2px)}}
+</style><style id="momorie-watercolor-reference">
+
+/* Latest watercolor cafe reference — common header/footer */
+:root{--momo-navy:#2e416e;--momo-paper:#faf3eb}
+.site .top,.site .topbar{background:linear-gradient(100deg,#fbf4eb,#fcf6f1 53%,#f9f0ef)!important;border-bottom:1px solid #a6a0b2!important;box-shadow:inset 0 0 0 4px #f5e9e58c!important}
+.site .top:before,.site .topbar:before{inset:6px;border:1px solid #bcb0b9!important;border-radius:0!important}
+.site .brand,.site .brand .name{color:#2c3e70!important}
+.site .nav a,.site .about-nav a{color:#303f70!important;letter-spacing:.025em!important}
+.site .nav a.current:after,.site .about-nav a.sel:after{content:"●";color:#354675;bottom:-4px;font-size:8px}
+.site .scallop{height:23px!important;background:radial-gradient(ellipse 23px 22px at 23px 0,#8394bc 98%,transparent 100%) 0 0/92px 23px repeat-x,radial-gradient(ellipse 23px 22px at 69px 0,#d6aabd 98%,transparent 100%) 0 0/92px 23px repeat-x,#faf2e9!important}
+.site .town.reference-town{background:repeating-linear-gradient(0deg,#b6c3df27 0 9px,transparent 9px 20px),repeating-linear-gradient(90deg,#b6c3df23 0 9px,transparent 9px 20px),#fbf3ed!important;border-top:5px double #b0aec5!important}
+.site .reference-town .town-heading{border-radius:6px 6px 12px 12px!important;background:#faf2e8!important;border:3px double #9085a7!important;box-shadow:0 3px 0 #d1b8c7}
+.site .reference-town .town-nav{border:3px double #a5a1ba!important;background:#fbf4ec!important;border-radius:8px!important}
+.site .bottom.reference-bottom{background:#334977!important;border-top:4px double #a2afd0!important}
+
+</style><link rel="stylesheet" href="assets/momorie-shared.css">
+</head><body><div class="site"><a class="skip-link" href="#main-content">本文へ移動</a><header class="top momorie-header"><span class="momo-corner" aria-hidden="true"></span><span class="momo-corner right" aria-hidden="true"></span>
+<a class="brand" href="index.html" aria-label="いがらしももか HOME"><span class="momo-cup" aria-hidden="true"></span><span class="momo-brand-copy"><span class="momo-brand-name">いがらしももか</span><small>Momoka Igarashi · Creative Portfolio</small></span></a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="メニューを開く" class="menu-toggle" type="button">☰ MENU</button>
+<nav aria-label="メインナビゲーション" class="nav momo-main-nav" data-open="false" id="primary-nav"><a href="index.html">Home</a><a href="works.html" class="current" aria-current="page">Works</a><a href="about.html">About</a><a href="service.html">Service</a><a href="contact.html">Contact</a></nav>
+<div class="momo-deco" aria-hidden="true"><span class="momo-header-butterfly"></span><span class="momo-header-star">✦</span></div><span class="momo-moon-ribbon" aria-hidden="true"></span></header><div class="scallop momorie-awning" aria-hidden="true"></div><main class="details-main" id="main-content"><div class="breadcrumb"><a href="index.html">HOME</a> ／ <a class="works-breadcrumb" href="works.html">WORKS</a> ／ ハロウィン喫茶イベント ポスター</div>
+<article class="detail-sheet"><div class="detail-category">✧ GRAPHIC DESIGN ✧</div><h1>ハロウィン喫茶イベント ポスター</h1>
+<img alt="ハロウィン喫茶イベント ポスターの作品画像" class="detail-hero" decoding="async" loading="lazy" src="assets/halloween-poster.webp">
+<dl class="detail-meta"><div><dt>CATEGORY</dt><dd>Graphic Design</dd></div><div><dt>DATE</dt><dd>要確認</dd></div><div><dt>TOOLS</dt><dd>要確認</dd></div><div><dt>ROLE</dt><dd>イベント告知用ポスターデザイン／無償制作</dd></div></dl>
+<div class="detail-copy"><h2>Concept｜コンセプト</h2><p>老人ホームのハロウィン喫茶イベントを知らせるための、親しみやすい告知ポスターです。</p><h2>Background｜制作背景</h2><p>施設のイベントに向けて、無償で制作したポスターです。</p><h2>Details｜こだわったポイント</h2><p>ハロウィンのモチーフを柔らかい紙の質感と組み合わせ、イベント名・日時・メニューの情報を段階的に見せる構成にしています。</p><div class="detail-note">施設名などが写るため、公開前に施設側へ掲載範囲の確認を行う予定です。</div></div>
+<nav aria-label="前後の作品" class="details-nav"><a href="work-xien.html"><span>PREVIOUS / 前の作品</span>← シエンのオリジナルイラスト</a><a href="work-business-card.html" style="text-align:right"><span>NEXT / 次の作品</span>名刺デザイン →</a></nav><div class="return-row"><a class="return-link" href="works.html" id="works-return">✦ WORKS一覧へ戻る</a></div>
+</article></main><div class="town reference-town momo-moonlit-town" aria-label="モモリエ喫茶のサーカス・観覧車・街並みのイラスト">
+  <div aria-hidden="true" class="skyline-side left"></div><div aria-hidden="true" class="skyline-side right"></div><div class="town-heading"><div class="town-title">✧ MoMorie Kissa ✧</div><span class="town-sub">創作と、すきなものの記録帳</span></div><nav class="town-nav" aria-label="フッターのサイト内メニュー">
+    <a href="index.html">HOME</a><span aria-hidden="true">✦</span>
+    <a href="works.html">WORKS</a><span aria-hidden="true">✦</span>
+    <a href="about.html">ABOUT</a><span aria-hidden="true">✦</span>
+    <a href="service.html">SERVICE</a><span aria-hidden="true">✦</span>
+    <a href="contact.html">CONTACT</a>
+  </nav>
+</div>
+<footer class="bottom reference-bottom momo-night-bottom">
+  <div class="footer-brand"><span aria-hidden="true">✦</span><div><strong>いがらしももか</strong><small>Momoka Igarashi · Creative Portfolio</small></div></div>
+  <div class="footer-social"><a href="https://x.com/igarashimomoka5" rel="noopener noreferrer" target="_blank" aria-label="X（デザイナーアカウント）">X</a><a href="https://www.instagram.com/igarashimomoka5/" rel="noopener noreferrer" target="_blank" aria-label="Instagram（デザイナーアカウント）">Instagram</a></div>
+  <div class="footer-legal"><a href="order-guide.html">ご依頼ガイド</a><a href="terms.html">ご依頼規約</a><a href="privacy.html">プライバシーポリシー</a><a href="legal-notice.html">特定商取引法に基づく表記</a><span>© Momoka Igarashi</span></div>
+</footer></div><script>document.querySelectorAll('.menu-toggle').forEach(btn=>{btn.addEventListener('click',()=>{const nav=document.getElementById('primary-nav');const open=nav.getAttribute('data-open')==='true';nav.setAttribute('data-open',String(!open));btn.setAttribute('aria-expanded',String(!open));});});
+document.getElementById('works-return').addEventListener('click',()=>momorieState.setItem('momorieWorksRestore','yes'));document.querySelectorAll('.works-breadcrumb').forEach(a=>a.addEventListener('click',()=>momorieState.setItem('momorieWorksRestore','yes')));</script></body></html>
